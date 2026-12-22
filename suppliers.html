@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lieferantenbewertung | Prathamesh Shinde</title>
+<meta name="description" content="Interaktive Nutzwertanalyse mit Gewichten, Mindestanforderung und Vergabeempfehlung. Mit fiktiven Beispieldaten.">
+<link rel="canonical" href="https://prathamesh-de.github.io/suppliers.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://prathamesh-de.github.io/suppliers.html">
+<meta property="og:title" content="Lieferantenbewertung | Prathamesh Shinde"><meta property="og:description" content="Interaktive Nutzwertanalyse mit Gewichten, Mindestanforderung und Vergabeempfehlung. Mit fiktiven Beispieldaten.">
+<meta property="og:image" content="https://prathamesh-de.github.io/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c8371e'/%3E%3Ctext x='16' y='21.5' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EPS%3C/text%3E%3C/svg%3E">
+<script>(function(h,s){try{s=localStorage.getItem('ps-lang2')}catch(e){}if(/^de$|einkauf|^commodity-management$/.test(h)||s==='de'&&!/^en$|buyer|analyst|^procurement-/.test(h))document.documentElement.lang='de'})(location.hash.slice(1))</script>
+<link rel="stylesheet" href="font.css"><link rel="stylesheet" href="site.css">
+<style>
+.wt{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.4em;gap:0 16px;align-items:center}.wt span.v{text-align:right;font-weight:700}
+.wt+.wt{border-top:1px solid var(--rule)}.wt.all{border-top:2px solid var(--ink);padding:10px 0;font-weight:700;grid-template-columns:1fr auto}
+.warn{color:var(--hot);font-weight:600;margin-top:12px}.warn button{display:block;margin-top:10px;color:var(--ink)}.warn button[hidden]{display:none}
+.min{margin-top:14px;padding-top:6px;border-top:1px solid var(--rule)}
+.sup{padding:16px 0;border-top:1px solid var(--rule)}.sup .h{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.sup b{font-size:20px}.sup .h span{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.sup .bar{height:12px;margin:8px 0 8px;background:var(--rule)}.sup .bar i{display:block;height:100%;background:#cfc8bd;transition:width .3s}
+.sup p{color:var(--mute);font-size:16px}.sup.on b,.sup.on .h span{color:var(--hot)}.sup.on .bar i{background:var(--hot)}
+.sup.off .h span,.sup.off b{color:var(--mute);font-weight:500}.sup.off .bar i{background:var(--study)}.sup.off p{color:var(--ink)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin-top:20px}.duo div{border-top:1px solid var(--rule);padding-top:12px}.duo dt{font-size:15px;color:var(--mute)}.duo dd{font-size:22px;font-weight:800;margin-top:2px}
+.low{margin-top:clamp(30px,4vw,54px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:34px clamp(36px,5vw,84px);align-items:start}.low h3,.low summary{font-size:20px;min-height:48px}.low .num thead th{color:var(--ink);font-weight:700}
+.tool .note{margin-top:26px}
+@media(max-width:900px){.low{grid-template-columns:minmax(0,1fr)}.vt{order:-1}}
+@media(max-width:480px){.wt{grid-template-columns:minmax(0,7.2em) minmax(0,1fr) 3em;gap:0 12px}}
+</style></head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="de">Zum Inhalt</span></a>
+<header class="top"><a class="me" data-page="index.html" data-home href="index.html"><b>Prathamesh Shinde</b><span><span lang="en">Strategic procurement</span><span lang="de">Strategischer Einkauf</span><span class="ind"><span lang="en">, automotive and industry</span><span lang="de">, Automotive und Industrie</span></span></span></a>
+ <nav class="keep"><a data-page="index.html" data-home href="index.html"><span lang="en">Home</span><span lang="de">Startseite</span></a></nav><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button></div></header>
+<main id="main">
+<div class="ph"><a class="back" href="index.html#samples"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg><span lang="en">All work samples</span><span lang="de">Alle Arbeitsproben</span></a>
+ <h1><span lang="en">When would I not recommend the cheapest supplier?</span><span lang="de">Wann empfehle ich nicht den günstigsten Lieferanten?</span></h1>
+ <p class="lead"><span lang="en">Three fictional suppliers, five criteria. Move the weights and see how the ranking changes. A supplier that misses the minimum for quality is out, however low the price is.</span><span lang="de">Drei fiktive Lieferanten, fünf Kriterien. Verschieben Sie die Gewichte und sehen Sie, wie sich die Rangfolge ändert. Wer den Mindestwert für Qualität verfehlt, scheidet aus, egal wie niedrig der Preis ist.</span></p></div>
+<section class="tool" id="model">
+ <div class="two" style="margin-top:0">
+  <div>
+   <h2 style="font-size:20px;min-height:36px"><span lang="en">Weights</span><span lang="de">Gewichte</span></h2>
+   <div id="weights"></div>
+   <div class="wt all"><span><span lang="en">Total</span><span lang="de">Summe</span></span><span class="v" id="sum"></span></div>
+   <div class="min"><div class="wt"><label for="min"><span lang="en">Minimum for quality</span><span lang="de">Mindestwert Qualität</span></label><input type="range" id="min" min="0" max="100" step="1"><span class="v" id="minv"></span></div></div>
+   <div class="warn" role="status"><span id="warn"></span><button type="button" class="quiet" id="fix" hidden><span lang="en">Scale to 100%</span><span lang="de">Auf 100&nbsp;% bringen</span></button></div>
+  </div>
+  <div>
+   <div class="vt" aria-live="polite"><h2 id="h"></h2><p id="p1"></p><p class="m" id="p2"></p></div>
+   <dl class="duo"><div><dt><span lang="en">Going by cost alone</span><span lang="de">Nur nach Kosten</span></dt><dd id="d1"></dd></div><div><dt><span lang="en">Going by all criteria</span><span lang="de">Nach allen Kriterien</span></dt><dd id="d2"></dd></div></dl>
+   <div id="sup" style="margin-top:22px"></div>
+  </div>
+ </div>
+ <div class="low">
+  <details id="edit" open><summary><span lang="en">Change the scores</span><span lang="de">Bewertungen ändern</span></summary><table class="num" id="inp"></table><button type="button" class="quiet" id="reset" style="margin-top:18px"><span lang="en">Reset the example</span><span lang="de">Beispiel zurücksetzen</span></button></details>
+  <div><h3 style="display:flex;align-items:center"><span lang="en">What the points do not show</span><span lang="de">Was die Punkte nicht zeigen</span></h3>
+   <ul class="checks" style="margin-top:4px">
+    <li><span lang="en">Supplier A has one plant and no backup site.</span><span lang="de">Lieferant A hat nur ein Werk und keinen Ausweichstandort.</span></li>
+    <li><span lang="en">Supplier B missed delivery dates in the last two quarters.</span><span lang="de">Lieferant B hat in den letzten zwei Quartalen Termine verfehlt.</span></li>
+    <li><span lang="en">Supplier C has two plants that can cover for each other.</span><span lang="de">Lieferant C hat zwei Werke, die füreinander einspringen können.</span></li>
+   </ul></div>
+ </div>
+ <p class="note"><span lang="en">Fictional example data. Scores run from 0 to 100, higher is better. I would agree the weights with engineering and quality before the offers are opened, so nobody can shape them to fit a favourite.</span><span lang="de">Fiktive Beispieldaten. Die Bewertungen reichen von 0 bis 100, höher ist besser. Die Gewichte würde ich mit Entwicklung und Qualität festlegen, bevor die Angebote geöffnet werden. So kann sie niemand passend zu einem Favoriten wählen.</span></p>
+</section>
+</main>
+<nav class="next" aria-label="More"><h2><span lang="en">More work samples</span><span lang="de">Weitere Arbeitsproben</span></h2><div class="rows"><a data-page="sourcing.html" href="sourcing.html"><b><span lang="en">International sourcing</span><span lang="de">Internationale Beschaffung</span></b><span class="d"><span lang="en">What is left of India’s price advantage? The topic of my thesis.</span><span lang="de">Was bleibt vom Preisvorteil aus Indien? Thema meiner Masterarbeit.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="eauctions.html" href="eauctions.html"><b><span lang="en">eAuctions</span><span lang="de">Elektronische Auktionen</span></b><span class="d"><span lang="en">Four formats, and when each one fits.</span><span lang="de">Vier Formate und wann welches passt.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="ai-quotes.html" href="ai-quotes.html"><b><span lang="en">Checking offers with AI</span><span lang="de">Angebote prüfen mit KI</span></b><span class="d"><span lang="en">Three offers become one comparable table.</span><span lang="de">Aus drei Angeboten wird eine vergleichbare Tabelle.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="spend.html" href="spend.html"><b><span lang="en">Spend analysis</span><span lang="de">Spend-Analyse</span></b><span class="d"><span lang="en">Filter spend and spot dependencies.</span><span lang="de">Ausgaben filtern und Abhängigkeiten erkennen.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div></nav>
+<footer class="foot"><p class="q"><span lang="en">Do you have questions about this example? I look forward to hearing from you.</span><span lang="de">Haben Sie Fragen zu diesem Beispiel? Ich freue mich auf den Austausch.</span></p>
+ <div class="acts"><a class="f" href="mailto:prathamesh1550@gmail.com">prathamesh1550@gmail.com</a><a href="Lebenslauf_Prathamesh_Shinde.pdf" download><span lang="en">Download CV (German, PDF)</span><span lang="de">Lebenslauf herunterladen (PDF)</span></a><a href="https://www.linkedin.com/in/-prathamesh-shinde/">LinkedIn</a></div>
+ <div class="legal"><span>Prathamesh Shinde, Stuttgart<span class="pr">, prathamesh-de.github.io</span></span><a data-page="datenschutz.html" href="datenschutz.html"><span lang="en">Privacy</span><span lang="de">Datenschutz</span></a></div></footer>
+<script src="site.js"></script>
+<script>
+{
+const {$,$$,T,num,pct,field}=PS;
+const CR=[['cost','Cost','Kosten',30,[85,95,75]],['qual','Quality','Qualität',25,[95,75,90]],['del','Delivery performance','Liefertreue',20,[90,70,95]],['tech','Technical capability','Technische Kompetenz',15,[85,80,90]],['sus','Sustainability','Nachhaltigkeit',10,[80,65,95]]];
+const N=['A','B','C'];let W,M,S;
+const start=()=>{W=CR.map(c=>c[3]);S=CR.map(c=>[...c[4]]);M=80};start();
+const sum=()=>W.reduce((a,b)=>a+b,0),score=j=>{const t=sum();return t?W.reduce((a,w,i)=>a+w*S[i][j],0)/t:0},ok=j=>S[1][j]>=M;
+function build(){
+ $('#weights').innerHTML=CR.map((c,i)=>'<div class="wt"><label for="w'+i+'">'+T(c[1],c[2])+'</label><input type="range" id="w'+i+'" min="0" max="100" step="1" value="'+W[i]+'"><span class="v" id="wv'+i+'"></span></div>').join('');
+ CR.forEach((c,i)=>$('#w'+i).addEventListener('input',e=>{W[i]=+e.target.value;draw()}));
+ $('#inp').innerHTML='<thead><tr><th scope="col">'+T('Supplier','Lieferant')+'</th>'+N.map(n=>'<th scope="col">'+n+'</th>').join('')+'</tr></thead><tbody>'+CR.map((c,i)=>'<tr><th scope="row">'+T(c[1],c[2])+'</th>'+N.map((n,j)=>'<td><input class="n" id="s'+i+j+'" aria-label="'+T(c[1],c[2])+' '+n+'"></td>').join('')+'</tr>').join('')+'</tbody>';
+ CR.forEach((c,i)=>N.forEach((n,j)=>field($('#s'+i+j),{get:()=>S[i][j],set:v=>{S[i][j]=v},min:0,max:100,d:0,after:draw})));
+ $('#sup').innerHTML=N.map(n=>'<div class="sup"><div class="h"><b>'+T('Supplier ','Lieferant ')+n+'</b><span></span></div><div class="bar" aria-hidden="true"><i></i></div><p></p></div>').join('');
+ $('#min').value=M;
+}
+function draw(){
+ const t=sum(),P=N.map((n,j)=>score(j)),q=[0,1,2].filter(ok).sort((a,b)=>P[b]-P[a]),cheap=[0,1,2].sort((a,b)=>S[0][b]-S[0][a])[0],L=j=>T('Supplier\u00a0','Lieferant\u00a0')+N[j];
+ CR.forEach((c,i)=>{$('#wv'+i).textContent=pct(W[i]);$('#w'+i).setAttribute('aria-valuetext',pct(W[i]))});
+ $('#sum').textContent=pct(t);$('#sum').style.color=t===100?'':'var(--hot)';
+ $('#warn').textContent=t===100?'':t===0?T('Please give at least one criterion a weight.','Bitte mindestens ein Kriterium gewichten.'):T('The weights add up to '+pct(t)+', not 100%. The points are scaled to 100% until you correct this.','Die Gewichte ergeben '+pct(t)+' statt 100 %. Bis zur Korrektur sind die Punkte auf 100 % umgerechnet.');
+ $('#fix').hidden=t===100||t===0;$('#minv').textContent=num(M);
+ $$('#sup .sup').forEach((el,j)=>{const good=ok(j);el.classList.toggle('on',q[0]===j&&t>0);el.classList.toggle('off',!good);$('.h span',el).textContent=num(P[j],1);$('.bar i',el).style.width=P[j]+'%';
+  $('p',el).textContent=good?T('Quality '+num(S[1][j])+', meets the minimum of '+num(M)+'.','Qualität '+num(S[1][j])+', erfüllt den Mindestwert von '+num(M)+'.'):T('Out: quality '+num(S[1][j])+' instead of at least '+num(M)+'.','Scheidet aus: Qualität '+num(S[1][j])+' statt mindestens '+num(M)+'.')});
+ $('#d1').textContent=L(cheap);$('#d2').textContent=q.length&&t?L(q[0]):T('Nobody','Niemand');
+ if(!t||!q.length){$('#h').textContent=t?T('I would not award this contract yet.','Ich würde noch nicht vergeben.'):T('No weights, no recommendation.','Ohne Gewichte keine Empfehlung.');
+  $('#p1').textContent=t?T('No supplier meets the minimum for quality. I would ask for improvement plans or invite further offers.','Kein Lieferant erfüllt den Mindestwert für Qualität. Ich würde Verbesserungspläne anfordern oder weitere Angebote einholen.'):'';$('#p2').textContent='';return}
+ const a=q[0],b=q[1],d=b===undefined?null:P[a]-P[b];
+ $('#h').textContent=T('My recommendation: '+L(a)+'.','Meine Empfehlung: '+L(a)+'.');
+ $('#p1').textContent=a===cheap?T(L(a)+' has the best cost score and also leads across all criteria, with '+num(P[a],1)+' points.',L(a)+' hat die beste Kostenbewertung und liegt auch über alle Kriterien vorn, mit '+num(P[a],1)+' Punkten.')
+  :T(L(a)+' leads with '+num(P[a],1)+' points. ',L(a)+' liegt mit '+num(P[a],1)+' Punkten vorn. ')+(ok(cheap)?T(L(cheap)+' would be cheaper, but loses on the other criteria.',L(cheap)+' wäre günstiger, verliert aber bei den übrigen Kriterien.'):T(L(cheap)+' would be cheaper, but misses the minimum for quality.',L(cheap)+' wäre günstiger, verfehlt aber den Mindestwert für Qualität.'));
+ $('#p2').textContent=d===null?T('No other supplier meets the minimum. That is a dependency I would point out before the award.','Kein anderer Lieferant erfüllt den Mindestwert. Auf diese Abhängigkeit würde ich vor der Vergabe hinweisen.')
+  :d<2?T('The lead over '+L(b)+' is only '+num(d,1)+' points. Before the award I would go through the scores again with engineering and quality.','Der Vorsprung vor '+L(b)+' beträgt nur '+num(d,1)+' Punkte. Vor der Vergabe würde ich die Bewertungen deshalb noch einmal mit Entwicklung und Qualität durchgehen.')
+  :T('The lead over '+L(b)+' is '+num(d,1)+' points.','Der Vorsprung vor '+L(b)+' beträgt '+num(d,1)+' Punkte.');
+}
+$('#min').addEventListener('input',e=>{M=+e.target.value;draw()});
+/* scale to exactly 100: round down, then give the missing points to the largest remainders */
+$('#fix').addEventListener('click',()=>{const t=sum(),x=W.map(w=>w*100/t),f=x.map(Math.floor);let r=100-f.reduce((a,b)=>a+b,0);x.map((v,i)=>[v-f[i],i]).sort((a,b)=>b[0]-a[0]).slice(0,r).forEach(([,i])=>f[i]++);W=f;W.forEach((w,i)=>{$('#w'+i).value=w});draw()});
+$('#reset').addEventListener('click',()=>{start();build();draw()});
+if(innerWidth<700)$('#edit').open=false;
+PS.page(()=>{build();draw()});
+}
+</script>
+</body></html>

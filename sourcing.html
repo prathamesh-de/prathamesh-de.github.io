@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internationale Beschaffung | Prathamesh Shinde</title>
+<meta name="description" content="Interaktives Modell: Was bleibt vom Preisvorteil aus Indien nach Fracht, Zoll, Bestand und Risiko? Mit fiktiven Beispieldaten.">
+<link rel="canonical" href="https://prathamesh-de.github.io/sourcing.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://prathamesh-de.github.io/sourcing.html">
+<meta property="og:title" content="Internationale Beschaffung | Prathamesh Shinde"><meta property="og:description" content="Interaktives Modell: Was bleibt vom Preisvorteil aus Indien nach Fracht, Zoll, Bestand und Risiko? Mit fiktiven Beispieldaten.">
+<meta property="og:image" content="https://prathamesh-de.github.io/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c8371e'/%3E%3Ctext x='16' y='21.5' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EPS%3C/text%3E%3C/svg%3E">
+<script>(function(h,s){try{s=localStorage.getItem('ps-lang2')}catch(e){}if(/^de$|einkauf|^commodity-management$/.test(h)||s==='de'&&!/^en$|buyer|analyst|^procurement-/.test(h))document.documentElement.lang='de'})(location.hash.slice(1))</script>
+<link rel="stylesheet" href="font.css"><link rel="stylesheet" href="site.css">
+<style>
+.regs{display:grid;gap:22px}
+.reg .h{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.reg b{font-size:19px}.reg .h span{font-size:21px;font-weight:800;letter-spacing:-.02em}
+.reg.on b,.reg.on .h span{color:var(--hot)}
+.bar{display:flex;gap:2px;height:34px;margin-top:7px}.bar i{display:block;background:#ff6a4d;transition:width .35s}.bar i:first-child{background:#cfc8bd}.reg:not(.on) .bar i:not(:first-child){background:#b5533f}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;color:var(--mute);font-size:16px}.key span span{display:inline}.key i{display:inline-block;width:12px;height:12px;margin-right:8px;background:#cfc8bd}.key .x i{background:#ff6a4d}
+.wide{margin-top:clamp(30px,4vw,54px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px clamp(36px,5vw,84px);align-items:start}
+.wide .num thead th{color:var(--ink);font-weight:700;font-size:16px}.wide .num td{white-space:nowrap}.wide h3,.wide summary{font-size:20px;min-height:48px}.wide h3{display:flex;align-items:center}
+.glob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;margin-top:18px}.glob label{font-size:15px;color:var(--mute);line-height:1.3;display:flex;flex-direction:column;justify-content:space-between}
+#inp tr:last-child .n{min-width:calc(6.6ch + 4px)}.tool .note{margin-top:26px}
+.src li{padding:14px 0;border-top:1px solid var(--rule)}.src b{display:block}.src a{font-weight:600;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:4px}
+@media(max-width:900px){.wide{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.wide .num th,.wide .num td{padding-left:8px;font-size:15.5px}.wide .num th:first-child{padding-left:0}.wide .n{font-size:16px}.wide .num thead th{font-size:14.5px}.glob{grid-template-columns:1fr 1fr}}
+@media(max-width:370px){.wide .num th,.wide .num td{padding-left:6px;font-size:14.5px}.wide .num thead th{font-size:13px;letter-spacing:-.01em}.wide .n{font-size:15px;padding:0}}
+</style></head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="de">Zum Inhalt</span></a>
+<header class="top"><a class="me" data-page="index.html" data-home href="index.html"><b>Prathamesh Shinde</b><span><span lang="en">Strategic procurement</span><span lang="de">Strategischer Einkauf</span><span class="ind"><span lang="en">, automotive and industry</span><span lang="de">, Automotive und Industrie</span></span></span></a>
+ <nav class="keep"><a data-page="index.html" data-home href="index.html"><span lang="en">Home</span><span lang="de">Startseite</span></a></nav><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button></div></header>
+<main id="main">
+<div class="ph"><a class="back" href="index.html#samples"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg><span lang="en">All work samples</span><span lang="de">Alle Arbeitsproben</span></a>
+ <h1><span lang="en">What is left of the price advantage?</span><span lang="de">Was bleibt vom Preisvorteil?</span></h1>
+ <p class="lead"><span lang="en">In my master’s thesis at Hochschule Hof I examine sourcing castings, forgings and electronics for electric vehicles from India. This model shows how I approach such a question. All numbers are fictional and are not results of the thesis.</span><span lang="de">In meiner Masterarbeit an der Hochschule Hof untersuche ich die Beschaffung von Guss- und Schmiedeteilen sowie Elektronik für Elektrofahrzeuge aus Indien. Dieses Modell zeigt, wie ich an eine solche Frage herangehe. Alle Zahlen sind fiktiv und keine Ergebnisse der Arbeit.</span></p></div>
+<section class="tool" id="model">
+ <p class="ask" id="ask"><span lang="en">What happens if …</span><span lang="de">Was passiert, wenn …</span></p>
+ <div class="pills" id="sc" role="group" aria-labelledby="ask">
+  <button type="button" data-s="fr" aria-pressed="false"><span lang="en">Freight costs 20% more</span><span lang="de">die Fracht 20&nbsp;% teurer wird</span></button>
+  <button type="button" data-s="eu" aria-pressed="false"><span lang="en">The euro loses 10%</span><span lang="de">der Euro 10&nbsp;% verliert</span></button>
+  <button type="button" data-s="lt" aria-pressed="false"><span lang="en">India takes 4 weeks longer</span><span lang="de">Indien 4 Wochen länger braucht</span></button>
+  <button type="button" data-s="vo" aria-pressed="false"><span lang="en">Volume falls by 30%</span><span lang="de">die Menge um 30&nbsp;% sinkt</span></button>
+  <button type="button" data-s="qu" aria-pressed="false"><span lang="en">Quality costs double</span><span lang="de">sich die Qualitätskosten verdoppeln</span></button>
+  <button type="button" data-s="du" aria-pressed="false"><span lang="en">Duty falls to zero</span><span lang="de">der Zoll entfällt</span></button>
+  <button type="button" data-s="cb" aria-pressed="false"><span lang="en">CBAM adds €3 per part</span><span lang="de">CBAM 3&nbsp;€ je Teil kostet</span></button>
+ </div>
+ <div class="two">
+  <div class="vt" aria-live="polite"><h2 id="h"></h2><p id="p1"></p><p class="m" id="p2"></p>
+   <dl class="kpi"><div><dt id="k1t"></dt><dd id="k1"></dd></div><div><dt id="k2t"></dt><dd id="k2"></dd></div></dl></div>
+  <div><div class="regs" id="regs"></div>
+   <p class="key"><span><i></i><span lang="en">Price from the supplier</span><span lang="de">Preis des Lieferanten</span></span><span class="x"><i></i><span lang="en">Everything that comes on top</span><span lang="de">Alles, was noch hinzukommt</span></span></p></div>
+ </div>
+ <div class="wide">
+  <div><h3><span lang="en">Cost per part in euros</span><span lang="de">Kosten je Teil in Euro</span></h3><table class="num" id="tab"></table></div>
+  <details id="edit" open><summary><span lang="en">Change the assumptions</span><span lang="de">Annahmen ändern</span></summary><table class="num" id="inp"></table>
+   <div class="glob"><label><span lang="en">Parts per year</span><span lang="de">Teile pro Jahr</span><input class="n" id="g-vol"></label><label><span lang="en">Stock-keeping cost, % per year</span><span lang="de">Lagerhaltung, % pro Jahr</span><input class="n" id="g-rate"></label><label><span lang="en">Change in the euro, %</span><span lang="de">Veränderung des Euro, %</span><input class="n" id="g-euro"></label></div>
+   <button type="button" class="quiet" id="reset" style="margin-top:20px"><span lang="en">Reset the example</span><span lang="de">Beispiel zurücksetzen</span></button></details>
+ </div>
+ <p class="note"><span lang="en">Fictional example data. India is priced in a foreign currency, the other two in euros. Duty is charged on price plus freight. Stock covers delivery time plus safety stock. Supervision means audits, travel and coordination, spread over the yearly volume.</span><span lang="de">Fiktive Beispieldaten. Indien rechnet in Fremdwährung ab, die anderen beiden in Euro. Der Zoll fällt auf Preis plus Fracht an. Der Bestand deckt Lieferzeit und Sicherheitsbestand ab. Betreuung steht für Audits, Reisen und Abstimmung, verteilt auf die Jahresmenge.</span></p>
+</section>
+<section class="band"><div class="two" style="margin-top:0">
+ <div><h2><span lang="en">Before I would award to India</span><span lang="de">Bevor ich nach Indien vergeben würde</span></h2>
+  <ul class="checks" style="margin-top:18px">
+   <li><span lang="en">Audit the plant and approve first samples before series production starts.</span><span lang="de">Werk auditieren und Erstmuster freigeben, bevor die Serie startet.</span></li>
+   <li><span lang="en">Agree a currency clause, because the exchange rate can use up the advantage.</span><span lang="de">Eine Währungsklausel vereinbaren, weil der Wechselkurs den Vorteil aufzehren kann.</span></li>
+   <li><span lang="en">Keep a second source for critical parts.</span><span lang="de">Für kritische Teile eine zweite Quelle behalten.</span></li>
+   <li><span lang="en">Check the tariff code and proof of origin with customs experts.</span><span lang="de">Zolltarifnummer und Ursprungsnachweis mit der Zollabteilung prüfen.</span></li>
+  </ul></div>
+ <div><h2><span lang="en">Rules to watch</span><span lang="de">Regeln, die ich beobachte</span></h2>
+  <ul class="src" style="margin-top:18px">
+   <li><b><span lang="en">EU–India free trade agreement</span><span lang="de">EU-Indien-Freihandelsabkommen</span></b><span lang="en">Signed on 16 December 2026, but not in force yet. The European Parliament still has to give its consent. <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838">European Commission</a></span><span lang="de">Am 16. Dezember 2026 unterzeichnet, aber noch nicht in Kraft. Das Europäische Parlament muss noch zustimmen. <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838">EU-Kommission</a></span></li>
+   <li><b><span lang="en">Carbon border levy, CBAM</span><span lang="de">CO₂-Grenzausgleich, CBAM</span></b><span lang="en">Applies to goods such as steel and aluminium. A provisional deal of 1 December 2026 would add 417 downstream products from 2028. <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/">Council of the EU</a></span><span lang="de">Gilt unter anderem für Stahl und Aluminium. Nach einer vorläufigen Einigung vom 1. Dezember 2026 sollen ab 2028 weitere 417 Produkte dazukommen. <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/">Rat der EU</a></span></li>
+  </ul><p class="note" style="margin-top:14px"><span lang="en">As of 22 December 2026.</span><span lang="de">Stand: 22. Dezember 2026.</span></p></div>
+</div></section>
+</main>
+<nav class="next" aria-label="More"><h2><span lang="en">More work samples</span><span lang="de">Weitere Arbeitsproben</span></h2><div class="rows"><a data-page="suppliers.html" href="suppliers.html"><b><span lang="en">Supplier evaluation</span><span lang="de">Lieferantenbewertung</span></b><span class="d"><span lang="en">Weight the criteria and derive a recommendation.</span><span lang="de">Kriterien gewichten und eine Empfehlung ableiten.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="eauctions.html" href="eauctions.html"><b><span lang="en">eAuctions</span><span lang="de">Elektronische Auktionen</span></b><span class="d"><span lang="en">Four formats, and when each one fits.</span><span lang="de">Vier Formate und wann welches passt.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="ai-quotes.html" href="ai-quotes.html"><b><span lang="en">Checking offers with AI</span><span lang="de">Angebote prüfen mit KI</span></b><span class="d"><span lang="en">Three offers become one comparable table.</span><span lang="de">Aus drei Angeboten wird eine vergleichbare Tabelle.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="spend.html" href="spend.html"><b><span lang="en">Spend analysis</span><span lang="de">Spend-Analyse</span></b><span class="d"><span lang="en">Filter spend and spot dependencies.</span><span lang="de">Ausgaben filtern und Abhängigkeiten erkennen.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div></nav>
+<footer class="foot"><p class="q"><span lang="en">Do you have questions about this example? I look forward to hearing from you.</span><span lang="de">Haben Sie Fragen zu diesem Beispiel? Ich freue mich auf den Austausch.</span></p>
+ <div class="acts"><a class="f" href="mailto:prathamesh1550@gmail.com">prathamesh1550@gmail.com</a><a href="Lebenslauf_Prathamesh_Shinde.pdf" download><span lang="en">Download CV (German, PDF)</span><span lang="de">Lebenslauf herunterladen (PDF)</span></a><a href="https://www.linkedin.com/in/-prathamesh-shinde/">LinkedIn</a></div>
+ <div class="legal"><span>Prathamesh Shinde, Stuttgart<span class="pr">, prathamesh-de.github.io</span></span><a data-page="datenschutz.html" href="datenschutz.html"><span lang="en">Privacy</span><span lang="de">Datenschutz</span></a></div></footer>
+<script src="site.js"></script>
+<script>
+{
+const {$,$$,T,num,eur,pct,field}=PS;
+const DEF=[{k:'de',en:'Germany',de:'Deutschland',p:100,f:2,z:0,l:2,s:2,q:1,b:20000},{k:'ee',en:'Eastern Europe (EU)',de:'Osteuropa (EU)',p:88,f:4,z:0,l:4,s:3,q:2,b:40000},{k:'in',en:'India',de:'Indien',p:70,f:9,z:4,l:10,s:6,q:4,b:120000}];
+const R=DEF.map(r=>({...r})),G0={vol:40000,rate:20,euro:0},G={...G0},S={};
+const ROWS=[['price','Price','Preis'],['freight','Freight','Fracht'],['duty','Duty','Zoll'],['cbam','CBAM','CBAM'],['stock','Stock','Bestand'],['quality','Quality','Qualität'],['care','Supervision','Betreuung']];
+/* one part, all costs. extra = further change of the euro in percent, used to find the tipping point */
+function parts(r,extra=0){
+ const e=G.euro+(S.eu?-10:0)+extra,fx=r.k==='in'?1/(1+e/100):1,price=r.p*fx,freight=r.f*(S.fr?1.2:1)*fx,vol=G.vol*(S.vo?.7:1);
+ const duty=(price+freight)*(S.du?0:r.z)/100,stock=(price+freight)*G.rate/100/52*(r.l+(S.lt&&r.k==='in'?4:0)+r.s),quality=price*r.q/100*(S.qu?2:1);
+ const o={price,freight,duty,cbam:S.cb&&r.k==='in'?3:0,stock,quality,care:r.b/vol};
+ o.total=Object.values(o).reduce((a,b)=>a+b,0);return o;
+}
+/* change of the euro at which India costs the same as x */
+function tip(x){
+ const d=e=>parts(R[2],e).total-parts(x).total,base=G.euro+(S.eu?-10:0);let a=-60-base,b=150;if(d(a)*d(b)>0)return null;
+ for(let i=0;i<80;i++){const m=(a+b)/2;if(d(a)*d(m)<=0)b=m;else a=m}return (a+b)/2;
+}
+const C=[['p','Price, €','Preis, €',2,0,1e6],['f','Freight, €','Fracht, €',2,0,1e5],['z','Duty, %','Zoll, %',1,0,100],['l','Delivery time, weeks','Lieferzeit, Wochen',0,0,60],['s','Safety stock, weeks','Sicher\u00adheits\u00adbestand, Wochen',0,0,60],['q','Quality costs, % of price','Qualitäts\u00adkosten, % vom Preis',1,0,100],['b','Supervision per year, €','Betreuung pro Jahr, €',0,0,1e8]];
+let built='';
+function build(){
+ const nm=r=>PS.lang==='de'?r.de:r.en,hd='<thead><tr><th></th>'+R.map(r=>'<th scope="col" data-r="'+r.k+'">'+nm(r).replace(' (EU)','').replace('Eastern Europe','Eastern<br>Europe')+'</th>').join('')+'</tr></thead>';
+ $('#inp').innerHTML=hd+'<tbody>'+C.map(c=>'<tr><th scope="row">'+T(c[1],c[2])+'</th>'+R.map((r,i)=>'<td><input class="n" id="i-'+c[0]+i+'" aria-label="'+T(c[1],c[2])+' '+nm(r)+'"></td>').join('')+'</tr>').join('')+'</tbody>';
+ C.forEach(c=>R.forEach((r,i)=>field($('#i-'+c[0]+i),{get:()=>r[c[0]],set:v=>{r[c[0]]=v},min:c[4],max:c[5],d:c[3],after:draw})));
+ $('#tab').innerHTML=hd+'<tbody>'+ROWS.map(x=>'<tr data-x="'+x[0]+'"><th scope="row">'+T(x[1],x[2])+'</th>'+R.map(r=>'<td data-r="'+r.k+'"></td>').join('')+'</tr>').join('')+'<tr class="sum" data-x="total"><th scope="row">'+T('Total','Summe')+'</th>'+R.map(r=>'<td data-r="'+r.k+'"></td>').join('')+'</tr></tbody>';
+ $('#regs').innerHTML=R.map(r=>'<div class="reg" data-r="'+r.k+'"><div class="h"><b>'+nm(r)+'</b><span></span></div><div class="bar" aria-hidden="true">'+ROWS.map(()=>'<i></i>').join('')+'</div></div>').join('');
+}
+const gf={vol:[100,1e7,0],rate:[0,100,0],euro:[-50,100,0]},tidy=Object.keys(gf).map(k=>field($('#g-'+k),{get:()=>G[k],set:v=>{G[k]=v},min:gf[k][0],max:gf[k][1],d:gf[k][2],after:()=>draw()}));
+function draw(){
+ const P=R.map(r=>parts(r)),tot=P.map(p=>p.total),o=[0,1,2].sort((a,b)=>tot[a]-tot[b]),b=o[0],n=o[1],top=Math.max(...tot),even=(tot[n]-tot[b])/tot[n]<.01;
+ const nm=i=>PS.lang==='de'?R[i].de.replace(' (EU)',''):R[i].en.replace(' (EU)','').replace('Eastern','Eastern'),vol=G.vol*(S.vo?.7:1);
+ $$('#regs .reg').forEach((el,i)=>{el.classList.toggle('on',i===b||(even&&i===n));$('.h span',el).textContent=eur(tot[i]);$$('.bar i',el).forEach((s,j)=>{const v=P[i][ROWS[j][0]];s.style.width=v/top*100+'%';s.style.display=v>0?'':'none'})});
+ $$('#tab tbody tr').forEach(tr=>{const x=tr.dataset.x;tr.hidden=x==='cbam'&&!S.cb;$$('td',tr).forEach((td,i)=>{td.textContent=num(P[i][x],2);td.classList.toggle('on',x==='total'&&(i===b||(even&&i===n)))})});
+ $('#h').textContent=even?T(nm(b)+' and '+nm(n)+' are practically level.',nm(b)+' und '+nm(n)+' liegen praktisch gleichauf.')
+  :b===2?T('India is still the cheapest option.','Indien bleibt die günstigste Option.'):T(nm(b)+' is the cheapest option.',nm(b)+' ist die günstigste Option.');
+ const adv=P[0].price-P[2].price,left=tot[0]-tot[2];
+ $('#p1').textContent=adv>0?T('On paper, India is '+eur(adv)+' per part cheaper than Germany. ','Auf dem Papier ist Indien '+eur(adv)+' je Teil günstiger als Deutschland. ')+(left>=0?T('After all other costs, '+eur(left)+' of that is left.','Nach allen weiteren Kosten bleiben davon '+eur(left)+'.'):T('After all other costs, India is '+eur(-left)+' more expensive.','Nach allen weiteren Kosten ist Indien '+eur(-left)+' teurer.'))
+  :T('With these numbers, India has no price advantage over Germany to begin with.','Mit diesen Zahlen hat Indien von Anfang an keinen Preisvorteil gegenüber Deutschland.');
+ /* compare India with the better of the other two */
+ const r=tot[0]<tot[1]?0:1,gap=tot[r]-tot[2],t=tip(R[r]),pc=t===null?null:Math.abs(t);
+ $('#p2').textContent=(gap>=0?T('Compared with '+nm(r)+', the advantage is '+eur(gap)+'. ','Gegenüber '+nm(r)+' beträgt der Vorteil '+eur(gap)+'. '):T('India is '+eur(-gap)+' above '+nm(r)+'. ','Indien liegt '+eur(-gap)+' über '+nm(r)+'. '))
+  +(pc===null||pc>50?'':gap>=0?T('It is gone if the euro loses about '+pct(pc,pc<10?1:0)+' of its value.','Er ist weg, wenn der Euro rund '+pct(pc,pc<10?1:0)+' an Wert verliert.'):T('India would only catch up if the euro gained about '+pct(pc,pc<10?1:0)+'.','Erst wenn der Euro um rund '+pct(pc,pc<10?1:0)+' steigt, holt Indien auf.'));
+ $('#k1t').textContent=T('Cost per year, '+nm(b),'Kosten pro Jahr, '+nm(b));$('#k1').textContent=eur(tot[b]*vol,0);
+ $('#k2t').textContent=T('Advantage over '+nm(n),'Vorteil gegenüber '+nm(n));$('#k2').innerHTML=eur((tot[n]-tot[b])*vol,0)+'<small>'+T('per year, ','pro Jahr, ')+pct((tot[n]-tot[b])/tot[n]*100,1)+'</small>';
+}
+$('#sc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S[b.dataset.s]=!S[b.dataset.s];b.setAttribute('aria-pressed',S[b.dataset.s]);draw()});
+$('#reset').addEventListener('click',()=>{R.forEach((r,i)=>Object.assign(r,DEF[i]));Object.assign(G,G0);for(const k in S)S[k]=false;$$('#sc button').forEach(b=>b.setAttribute('aria-pressed','false'));tidy.forEach(f=>f());build();draw()});
+if(innerWidth<700)$('#edit').open=false;
+PS.page(()=>{build();tidy.forEach(f=>f());draw()});
+}
+</script>
+</body></html>

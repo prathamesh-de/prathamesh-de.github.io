@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elektronische Auktionen im Vergleich | Prathamesh Shinde</title>
+<meta name="description" content="Englische Reverse-Auktion, Ticker, Holländische und Hongkong-Auktion im Vergleich, mit Auswahlhilfe.">
+<link rel="canonical" href="https://prathamesh-de.github.io/eauctions.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://prathamesh-de.github.io/eauctions.html">
+<meta property="og:title" content="Elektronische Auktionen im Vergleich | Prathamesh Shinde"><meta property="og:description" content="Englische Reverse-Auktion, Ticker, Holländische und Hongkong-Auktion im Vergleich, mit Auswahlhilfe.">
+<meta property="og:image" content="https://prathamesh-de.github.io/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c8371e'/%3E%3Ctext x='16' y='21.5' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EPS%3C/text%3E%3C/svg%3E">
+<script>(function(h,s){try{s=localStorage.getItem('ps-lang2')}catch(e){}if(/^de$|einkauf|^commodity-management$/.test(h)||s==='de'&&!/^en$|buyer|analyst|^procurement-/.test(h))document.documentElement.lang='de'})(location.hash.slice(1))</script>
+<link rel="stylesheet" href="font.css"><link rel="stylesheet" href="site.css">
+<style>
+.key{display:flex;align-items:center;gap:9px;font-size:16px}.key i{width:11px;height:11px;border-radius:50%;background:var(--ink)}.key i.b{background:var(--hot);margin-left:16px}
+.fmt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,2.8vw,40px);margin-top:26px}
+.fmt article{border-top:2px solid var(--ink);padding-top:14px;transition:opacity .25s}
+.fmt h2{font-size:20px;line-height:1.2;letter-spacing:-.01em;font-weight:700}
+.fmt svg{display:block;width:100%;height:236px;margin:12px 0 14px}.fmt svg text{font-size:14px;fill:var(--mute)}.fmt svg .res{font-size:18px;font-weight:800;fill:var(--ink)}
+.fmt p{line-height:1.45}.fmt .fit{color:var(--mute);margin-top:8px}
+.fmt.sel article:not(.hit){opacity:.5}.fmt.sel article.hit{border-top-color:var(--hot)}.fmt.sel .hit h2{color:var(--hot)}
+.pick{display:none}
+.again{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:clamp(26px,3vw,38px)}
+@media(max-width:1160px){.fmt{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}}
+@media(max-width:600px){.pick{display:grid;margin-top:22px}.fmt{display:block;margin-top:22px}.fmt article{display:none;border:0;padding:0}.fmt article.on{display:block}.fmt h2{display:none}.fmt.sel article{opacity:1!important}}
+.qu{padding:15px 0;border-top:1px solid var(--rule)}.qu p{font-weight:600}.qu .pills{margin-top:10px}.qu .pills button{min-height:44px}
+.ans{position:sticky;top:96px}
+@media(max-width:900px){.ans{position:static}}
+</style></head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="de">Zum Inhalt</span></a>
+<header class="top"><a class="me" data-page="index.html" data-home href="index.html"><b>Prathamesh Shinde</b><span><span lang="en">Strategic procurement</span><span lang="de">Strategischer Einkauf</span><span class="ind"><span lang="en">, automotive and industry</span><span lang="de">, Automotive und Industrie</span></span></span></a>
+ <nav class="keep"><a data-page="index.html" data-home href="index.html"><span lang="en">Home</span><span lang="de">Startseite</span></a></nav><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button></div></header>
+<main id="main">
+<div class="ph"><a class="back" href="index.html#samples"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg><span lang="en">All work samples</span><span lang="de">Alle Arbeitsproben</span></a>
+ <h1><span lang="en">Which eAuction fits which contract?</span><span lang="de">Welche eAuction passt zu welcher Vergabe?</span></h1>
+ <p class="lead"><span lang="en">At Voith I developed eAuction templates further and wrote training material for buyers. Here the same three fictional suppliers go through four formats.</span><span lang="de">Bei Voith habe ich eAuction-Vorlagen weiterentwickelt und Schulungsunterlagen für Einkäufer erstellt. Hier durchlaufen dieselben drei fiktiven Lieferanten vier Formate.</span></p></div>
+<section style="background:var(--field);padding:clamp(34px,4.4vw,60px) var(--g)" id="formats">
+ <p class="key"><i></i><span lang="en">Suppliers A and C</span><span lang="de">Lieferanten A und C</span><i class="b"></i><span lang="en">Supplier B</span><span lang="de">Lieferant B</span></p>
+ <div class="pills pick" id="pick" role="group" aria-label="eAuction">
+  <button type="button" data-f="rev" aria-pressed="true"><span lang="en">English reverse</span><span lang="de">Englische Reverse-Auktion</span></button><button type="button" data-f="tic" aria-pressed="false"><span lang="en">English ticker</span><span lang="de">Englische Ticker-Auktion</span></button><button type="button" data-f="dut" aria-pressed="false"><span lang="en">Dutch</span><span lang="de">Holländische Auktion</span></button><button type="button" data-f="hon" aria-pressed="false"><span lang="en">Hong Kong</span><span lang="de">Hongkong-Auktion</span></button></div>
+ <div class="fmt" id="fmt">
+  <article data-f="rev" class="on"><h2><span lang="en">English reverse</span><span lang="de">Englische Reverse-Auktion</span></h2><svg role="img"></svg><p><span lang="en">Suppliers undercut each other and can see their rank. The lowest bid wins.</span><span lang="de">Lieferanten unterbieten sich gegenseitig und können ihren Rang sehen. Das niedrigste Gebot gewinnt.</span></p><p class="fit"><span lang="en">Fits three or more suppliers with close offers.</span><span lang="de">Passt bei drei oder mehr Lieferanten mit ähnlichen Angeboten.</span></p></article>
+  <article data-f="tic"><h2><span lang="en">English ticker</span><span lang="de">Englische Ticker-Auktion</span></h2><svg role="img"></svg><p><span lang="en">The price falls in fixed steps. Suppliers confirm each step or drop out, until one is left.</span><span lang="de">Der Preis fällt in festen Schritten. Wer einen Schritt nicht bestätigt, scheidet aus, bis einer übrig bleibt.</span></p><p class="fit"><span lang="en">Fits when the buyer wants to set the pace.</span><span lang="de">Passt, wenn der Einkauf das Tempo vorgeben will.</span></p></article>
+  <article data-f="dut"><h2><span lang="en">Dutch</span><span lang="de">Holländische Auktion</span></h2><svg role="img"></svg><p><span lang="en">The price starts low and rises. The first supplier to accept wins.</span><span lang="de">Der Preis startet niedrig und steigt. Wer zuerst zusagt, gewinnt.</span></p><p class="fit"><span lang="en">Fits few suppliers and a fast decision.</span><span lang="de">Passt bei wenigen Lieferanten und einer schnellen Entscheidung.</span></p></article>
+  <article data-f="hon"><h2><span lang="en">Hong Kong</span><span lang="de">Hongkong-Auktion</span></h2><svg role="img"></svg><p><span lang="en">Starts like the ticker, but runs on until the last supplier stops. Nobody is told how many are left.</span><span lang="de">Beginnt wie der Ticker, läuft aber weiter, bis auch der letzte Lieferant aussteigt. Niemand erfährt, wie viele noch dabei sind.</span></p><p class="fit"><span lang="en">Fits when one supplier is clearly ahead.</span><span lang="de">Passt, wenn ein Lieferant klar vorn liegt.</span></p></article>
+ </div>
+ <div class="again"><button type="button" class="quiet" id="again"><span lang="en">Play again</span><span lang="de">Noch einmal abspielen</span></button><p class="note"><span lang="en">Suppliers and prices are fictional. In a real auction, the result depends on how each supplier behaves.</span><span lang="de">Lieferanten und Preise sind fiktiv. In einer echten Auktion hängt das Ergebnis vom Verhalten der Lieferanten ab.</span></p></div>
+</section>
+<section class="tool" id="model">
+ <div class="two" style="margin-top:0">
+  <div id="qs">
+   <h2 style="margin-bottom:14px"><span lang="en">Describe the contract</span><span lang="de">Beschreiben Sie die Vergabe</span></h2>
+   <div class="qu"><p id="q1"><span lang="en">How many suppliers are approved?</span><span lang="de">Wie viele Lieferanten sind freigegeben?</span></p><div class="pills" data-q="n" role="group" aria-labelledby="q1"><button type="button" data-v="1"><span lang="en">One</span><span lang="de">Einer</span></button><button type="button" data-v="2"><span lang="en">Two</span><span lang="de">Zwei</span></button><button type="button" data-v="3"><span lang="en">Three or more</span><span lang="de">Drei oder mehr</span></button></div></div>
+   <div class="qu"><p id="q2"><span lang="en">Are the requirements final?</span><span lang="de">Stehen die Anforderungen fest?</span></p><div class="pills" data-q="s" role="group" aria-labelledby="q2"><button type="button" data-v="yes"><span lang="en">Yes</span><span lang="de">Ja</span></button><button type="button" data-v="no"><span lang="en">Not yet</span><span lang="de">Noch nicht</span></button></div></div>
+   <div class="qu"><p id="q3"><span lang="en">How far apart are the offers?</span><span lang="de">Wie weit liegen die Angebote auseinander?</span></p><div class="pills" data-q="g" role="group" aria-labelledby="q3"><button type="button" data-v="close"><span lang="en">Close together</span><span lang="de">Nah beieinander</span></button><button type="button" data-v="wide"><span lang="en">One is clearly ahead</span><span lang="de">Einer liegt klar vorn</span></button></div></div>
+   <div class="qu"><p id="q4"><span lang="en">May suppliers see their rank?</span><span lang="de">Dürfen Lieferanten ihren Rang sehen?</span></p><div class="pills" data-q="t" role="group" aria-labelledby="q4"><button type="button" data-v="yes"><span lang="en">Yes</span><span lang="de">Ja</span></button><button type="button" data-v="no"><span lang="en">No</span><span lang="de">Nein</span></button></div></div>
+  </div>
+  <div class="vt ans" aria-live="polite"><h2 id="h"></h2><p id="p1"></p><p class="m" id="p2"></p></div>
+ </div>
+ <p class="note" style="margin-top:28px"><span lang="en">A rule of thumb, not a decision. Company rules, the platform and the relationship with the suppliers matter too.</span><span lang="de">Eine Faustregel, keine Entscheidung. Auch Unternehmensregeln, Plattform und die Beziehung zu den Lieferanten spielen eine Rolle.</span></p>
+</section>
+<section class="band"><div class="two" style="margin-top:0">
+ <h2><span lang="en">When I would not use an eAuction</span><span lang="de">Wann ich auf eine eAuction verzichten würde</span></h2>
+ <ul class="checks">
+  <li><span lang="en">The technical requirements are still open. Then suppliers would bid on different things.</span><span lang="de">Die technischen Anforderungen sind noch offen. Dann würden Lieferanten auf Unterschiedliches bieten.</span></li>
+  <li><span lang="en">Only one supplier is suitable. Without competition there is nothing to auction.</span><span lang="de">Nur ein Lieferant kommt infrage. Ohne Wettbewerb gibt es nichts zu versteigern.</span></li>
+  <li><span lang="en">We develop the part together. Then trust and know-how matter more than the last cent.</span><span lang="de">Wir entwickeln das Teil gemeinsam. Dann zählen Vertrauen und Know-how mehr als der letzte Cent.</span></li>
+  <li><span lang="en">We are not ready to award to the winner. An auction without consequences damages the next one.</span><span lang="de">Wir sind nicht bereit, an den Gewinner zu vergeben. Eine Auktion ohne Folgen schadet der nächsten.</span></li>
+ </ul></div></section>
+</main>
+<nav class="next" aria-label="More"><h2><span lang="en">More work samples</span><span lang="de">Weitere Arbeitsproben</span></h2><div class="rows"><a data-page="sourcing.html" href="sourcing.html"><b><span lang="en">International sourcing</span><span lang="de">Internationale Beschaffung</span></b><span class="d"><span lang="en">What is left of India’s price advantage? The topic of my thesis.</span><span lang="de">Was bleibt vom Preisvorteil aus Indien? Thema meiner Masterarbeit.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="suppliers.html" href="suppliers.html"><b><span lang="en">Supplier evaluation</span><span lang="de">Lieferantenbewertung</span></b><span class="d"><span lang="en">Weight the criteria and derive a recommendation.</span><span lang="de">Kriterien gewichten und eine Empfehlung ableiten.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="ai-quotes.html" href="ai-quotes.html"><b><span lang="en">Checking offers with AI</span><span lang="de">Angebote prüfen mit KI</span></b><span class="d"><span lang="en">Three offers become one comparable table.</span><span lang="de">Aus drei Angeboten wird eine vergleichbare Tabelle.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="spend.html" href="spend.html"><b><span lang="en">Spend analysis</span><span lang="de">Spend-Analyse</span></b><span class="d"><span lang="en">Filter spend and spot dependencies.</span><span lang="de">Ausgaben filtern und Abhängigkeiten erkennen.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div></nav>
+<footer class="foot"><p class="q"><span lang="en">Do you have questions about this example? I look forward to hearing from you.</span><span lang="de">Haben Sie Fragen zu diesem Beispiel? Ich freue mich auf den Austausch.</span></p>
+ <div class="acts"><a class="f" href="mailto:prathamesh1550@gmail.com">prathamesh1550@gmail.com</a><a href="Lebenslauf_Prathamesh_Shinde.pdf" download><span lang="en">Download CV (German, PDF)</span><span lang="de">Lebenslauf herunterladen (PDF)</span></a><a href="https://www.linkedin.com/in/-prathamesh-shinde/">LinkedIn</a></div>
+ <div class="legal"><span>Prathamesh Shinde, Stuttgart<span class="pr">, prathamesh-de.github.io</span></span><a data-page="datenschutz.html" href="datenschutz.html"><span lang="en">Privacy</span><span lang="de">Datenschutz</span></a></div></footer>
+<script src="site.js"></script>
+<script>
+{
+const {$,$$,T,eur,calm}=PS;
+/* eAuctions: four formats on one clock. t counts price steps, the longest format takes nine */
+const END=9,BIDS=[[0,'A',26],[0,'B',25.5],[0,'C',25],[1,'B',24.5],[1.9,'C',24],[2.8,'A',23.5],[3.6,'B',23],[4.6,'A',22.5],[5.4,'B',22],[6.4,'A',21.5],[7.2,'B',21]];
+const STEP={ /* first price, direction, number of steps, last step each supplier confirms */
+ tic:{p:26,d:-1,n:7,C:2,A:5},hon:{p:26,d:-1,n:9,C:2,A:5},dut:{p:14,d:1,n:5}};
+/* price range: shared on wide screens so the four can be compared, its own when only one is shown */
+const SPAN={rev:[26,20.4],tic:[26,19],hon:[26,17.2],dut:[18,14]};
+const e0=x=>eur(x,0);
+function auction(el,t){
+ const id=el.parentNode.dataset.f,W=el.clientWidth,Hh=el.clientHeight;if(!W)return;
+ const solo=getComputedStyle($('#pick')).display!=='none',[hi,lo]=solo?SPAN[id]:[26,14];
+ const w=(W-16)/END,x=k=>4+k*w,y=p=>38+(hi-p)/(hi-lo)*(Hh-66),f=n=>n.toFixed(1);
+ const ink='var(--ink)',hot='var(--hot)',mut='var(--mute)';
+ const line=(d,c,q)=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+q+'" stroke-linejoin="round" stroke-linecap="round"/>';
+ const dot=(a,b,c,r)=>'<circle cx="'+f(a)+'" cy="'+f(b)+'" r="'+r+'" fill="'+c+'"/>';
+ const txt=(a,b,v,an,cl)=>'<text x="'+f(a)+'" y="'+f(b)+'" text-anchor="'+(an||'start')+'"'+(cl?' class="'+cl+'"':'')+'>'+v+'</text>';
+ let g='';
+ if(id==='rev'){
+  g+=txt(x(0),y(26)-12,e0(26));
+  for(const n of ['C','A','B']){
+   const c=n==='B'?hot:n==='A'?ink:mut;let d='',last=0;
+   for(const [k,m,p] of BIDS){if(m!==n||k>t)continue;d+=d?'H'+f(x(k))+'V'+f(y(p)):'M'+f(x(k))+' '+f(y(p));last=p;if(k)g+=dot(x(k),y(p),c,3.2)}
+   g+=line(d+'H'+f(x(Math.min(t,END))),c,n==='B'?3.5:2);
+   if(n!=='B')g+=txt(x(END)+4,y(last)-8,t>=END?n:'','end');
+  }
+  if(t>=END)g+=dot(x(END),y(21),hot,8)+txt(W-2,y(21)+32,T('B wins, ','B gewinnt, ')+e0(21),'end','res');
+ }else{
+  const S=STEP[id],up=S.d>0,P=k=>S.p+S.d*k,till=Math.min(t,S.n);
+  let d='M'+f(x(0))+' '+f(y(S.p)),alone='';
+  g+=txt(x(0),up?y(S.p)+22:y(S.p)-22,e0(S.p));
+  for(let k=0;k<S.n&&k<till;k++){
+   const r=f(x(Math.min(k+1,till)));
+   if(!up&&k>S.A+1){alone+=(alone?'V'+f(y(P(k))):'M'+f(x(k))+' '+f(y(P(k-1)))+'V'+f(y(P(k))))+'H'+r}
+   else d+=(k?'V'+f(y(P(k))):'')+'H'+r;
+   if(!up&&t>k+.45){
+    const who=['A','B','C'].filter(n=>n==='B'||k<=S[n]);
+    who.forEach((n,i)=>{g+=dot(x(k)+w*(.5+(i-(who.length-1)/2)*.27),y(P(k))-8,n==='B'?hot:ink,2.8)});
+    for(const n of ['C','A'])if(k===S[n]+1)g+=txt(x(k)+w*.5+6,y(P(k))-17,T(n+' out',n+' raus'));
+   }
+  }
+  g+=line(d,ink,2.6)+(alone?line(alone,hot,3.5):'');
+  if(t>=S.n){
+   const X=x(S.n),Y=y(P(S.n-1));
+   g+=dot(X,Y,hot,8)+txt(Math.min(X+44,W-2),up?Y-20:Y+32,(up?T('B accepts, ','B sagt zu, '):T('B wins, ','B gewinnt, '))+e0(P(S.n-1)),'end','res');
+  }
+ }
+ el.setAttribute('viewBox','0 0 '+W+' '+Hh);el.innerHTML=g;
+ const r={rev:[26,21],tic:[26,20],hon:[26,18],dut:[14,18]}[id];
+ el.setAttribute('aria-label',T((id==='dut'?'The price rises from ':'The price falls from ')+e0(r[0])+' to '+e0(r[1])+'. Supplier B wins.',(id==='dut'?'Der Preis steigt von ':'Der Preis fällt von ')+e0(r[0])+' auf '+e0(r[1])+'. Lieferant B gewinnt.'));
+}
+const charts=$$('#fmt svg');let run=0,clock=END;
+const auctions=()=>charts.forEach(c=>auction(c,clock));
+function play(){cancelAnimationFrame(run);if(calm){clock=END;auctions();return}const t0=performance.now(),go=n=>{clock=Math.min(END,Math.max(0,(n-t0)/620));auctions();if(clock<END)run=requestAnimationFrame(go)};run=requestAnimationFrame(go)}
+const pick=f=>{$$('#pick button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===f));$$('#fmt article').forEach(a=>a.classList.toggle('on',a.dataset.f===f))};
+$('#again').addEventListener('click',play);
+$('#pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick(b.dataset.f);play()}});
+new ResizeObserver(auctions).observe($('#fmt'));
+if(!calm){const seen=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){seen.disconnect();play()}},{threshold:.35});seen.observe($('#fmt'))}
+
+/* which format: a rule of thumb with four questions */
+const Z={n:'3',s:'yes',g:'close',t:'yes'};let asked=false;
+const NAME={rev:['English reverse','Englische Reverse-Auktion'],tic:['English ticker','Englische Ticker-Auktion'],dut:['Dutch auction','Holländische Auktion'],hon:['Hong Kong auction','Hongkong-Auktion']};
+function advise(){
+ if(Z.s==='no')return[null,T('No eAuction yet.','Noch keine eAuction.'),T('I would first clarify the requirements with engineering and talk to the suppliers directly.','Ich würde zuerst die Anforderungen mit der Entwicklung klären und direkt mit den Lieferanten sprechen.'),T('Otherwise the prices are not comparable, however good the auction is.','Sonst sind die Preise nicht vergleichbar, egal wie gut die Auktion ist.')];
+ if(Z.n==='1')return[null,T('No eAuction.','Keine eAuction.'),T('With one supplier I would negotiate directly, based on a cost analysis.','Mit nur einem Lieferanten würde ich direkt verhandeln, auf Basis einer Kostenanalyse.'),T('In parallel I would look for a second source.','Parallel würde ich nach einer zweiten Quelle suchen.')];
+ if(Z.g==='wide')return Z.n==='2'?['dut',null,T('With two suppliers and one clear favourite, an English format would stop at the limit of the weaker one. In a Dutch auction the favourite does not know when the other will accept.','Bei zwei Lieferanten und einem klaren Favoriten würde ein englisches Format an der Grenze des Schwächeren enden. In der Holländischen Auktion weiß der Favorit nicht, wann der andere zusagt.'),T('Limit: there is only one chance. Everyone must understand the rules beforehand.','Grenze: Es gibt nur eine Chance. Alle müssen die Regeln vorher verstanden haben.')]
+  :['hon',null,T('The favourite should not notice when the others have dropped out. In the Hong Kong format the price keeps falling until the favourite stops as well.','Der Favorit soll nicht merken, wann die anderen ausgestiegen sind. In der Hongkong-Auktion fällt der Preis weiter, bis auch er aufhört.'),T('Limit: suppliers can find the format unfair if it is not explained openly.','Grenze: Lieferanten können das Format als unfair empfinden, wenn es nicht offen erklärt wird.')];
+ return Z.t==='yes'&&Z.n==='3'?['rev',null,T('Several suppliers with close offers push each other further down when they can see their rank.','Mehrere Lieferanten mit ähnlichen Angeboten unterbieten sich gegenseitig, wenn sie ihren Rang sehen.'),T('Limit: bidders may wait until the last minute. An automatic extension helps.','Grenze: Bieter warten womöglich bis zur letzten Minute. Eine automatische Verlängerung hilft.')]
+  :['tic',null,T('The buyer sets the steps, and every supplier has to decide at each price. The rank stays hidden.','Der Einkauf gibt die Schritte vor, und jeder Lieferant muss sich bei jedem Preis entscheiden. Der Rang bleibt verborgen.'),T('Limit: it ends as soon as only one supplier is left. A clear favourite could have gone lower.','Grenze: Sie endet, sobald nur ein Lieferant übrig ist. Ein klarer Favorit hätte womöglich weiter nachgegeben.')];
+}
+function show(){
+ $$('[data-q]').forEach(g=>$$('button',g).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===Z[g.dataset.q])));
+ const [f,h,a,b]=advise();$('#h').textContent=f?T('I would choose: '+NAME[f][0]+'.','Ich würde wählen: '+NAME[f][1]+'.'):h;$('#p1').textContent=a;$('#p2').textContent=b;
+ $('#fmt').classList.toggle('sel',asked&&!!f);$$('#fmt article').forEach(x=>x.classList.toggle('hit',x.dataset.f===f));if(asked&&f)pick(f);
+ auctions();
+}
+$('#qs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;Z[b.closest('[data-q]').dataset.q]=b.dataset.v;asked=true;show()});
+PS.page(show);
+}
+</script>
+</body></html>

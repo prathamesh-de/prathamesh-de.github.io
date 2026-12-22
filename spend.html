@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spend-Analyse | Prathamesh Shinde</title>
+<meta name="description" content="Interaktive Spend-Analyse mit simulierten Einkaufsdaten: Lieferanten, Warengruppen, Abhängigkeiten.">
+<link rel="canonical" href="https://prathamesh-de.github.io/spend.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://prathamesh-de.github.io/spend.html">
+<meta property="og:title" content="Spend-Analyse | Prathamesh Shinde"><meta property="og:description" content="Interaktive Spend-Analyse mit simulierten Einkaufsdaten: Lieferanten, Warengruppen, Abhängigkeiten.">
+<meta property="og:image" content="https://prathamesh-de.github.io/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c8371e'/%3E%3Ctext x='16' y='21.5' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EPS%3C/text%3E%3C/svg%3E">
+<script>(function(h,s){try{s=localStorage.getItem('ps-lang2')}catch(e){}if(/^de$|einkauf|^commodity-management$/.test(h)||s==='de'&&!/^en$|buyer|analyst|^procurement-/.test(h))document.documentElement.lang='de'})(location.hash.slice(1))</script>
+<link rel="stylesheet" href="font.css"><link rel="stylesheet" href="site.css">
+<style>
+.flt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:14px 22px;align-items:end}.flt label{font-size:15px;color:var(--mute)}
+.flt select{display:block;width:100%;height:48px;margin-top:4px;padding:0 36px 0 12px;border:1.5px solid var(--study);border-radius:0;background:#1d1b19 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23ff6a4d' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center/12px;color:var(--ink);font-size:17px;-webkit-appearance:none;appearance:none}.flt select option{background:#1d1b19;color:#efebe6}
+.k6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px clamp(16px,2.2vw,30px);margin-top:clamp(26px,3.4vw,42px)}.k6 div{border-top:1px solid var(--rule);padding-top:12px}.k6 dt{font-size:15px;color:var(--mute);line-height:1.3;min-height:2.6em}.k6 dd{font-size:clamp(21px,2vw,27px);font-weight:800;letter-spacing:-.02em}.k6 .al dd{color:var(--hot)}
+.ch2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px clamp(36px,5vw,84px);margin-top:clamp(30px,4vw,52px);align-items:start}.ch2 h2{font-size:20px;letter-spacing:-.01em;font-weight:700}
+.bars{margin-top:12px}.b{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 2.6em;gap:0 14px;align-items:center;min-height:44px;width:100%;padding:0;border:0;border-top:1px solid var(--rule);background:none;text-align:left;font-size:16px}
+.b small{display:block;font-size:14px;line-height:1.2;padding-bottom:4px}.b i{display:block;height:14px;background:#cfc8bd;transition:width .3s}.b span:last-child{text-align:right;font-weight:600}.b.on i{background:var(--hot)}.b.on span{color:var(--hot)}button.b:hover span:first-child{text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:4px}
+.do{margin-top:clamp(34px,4.4vw,60px)}.do ol{margin:18px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3.4vw,48px)}.do li{border-top:2px solid var(--hot);padding-top:14px}.do li b{display:block;font-size:20px;line-height:1.25;margin-bottom:6px}
+.tool .note{margin-top:28px}
+@media(max-width:1000px){.k6{grid-template-columns:repeat(3,minmax(0,1fr))}.flt{grid-template-columns:1fr 1fr}.do ol{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.ch2{grid-template-columns:minmax(0,1fr)}.k6{grid-template-columns:1fr 1fr}.b{grid-template-columns:minmax(0,8.6em) minmax(0,1fr) 2.6em;gap:0 10px}}
+</style></head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="de">Zum Inhalt</span></a>
+<header class="top"><a class="me" data-page="index.html" data-home href="index.html"><b>Prathamesh Shinde</b><span><span lang="en">Strategic procurement</span><span lang="de">Strategischer Einkauf</span><span class="ind"><span lang="en">, automotive and industry</span><span lang="de">, Automotive und Industrie</span></span></span></a>
+ <nav class="keep"><a data-page="index.html" data-home href="index.html"><span lang="en">Home</span><span lang="de">Startseite</span></a></nav><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button></div></header>
+<main id="main">
+<div class="ph"><a class="back" href="index.html#samples"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg><span lang="en">All work samples</span><span lang="de">Alle Arbeitsproben</span></a>
+ <h1><span lang="en">Where would I start to improve purchasing spend?</span><span lang="de">Wo würde ich bei den Einkaufsausgaben ansetzen?</span></h1>
+ <p class="lead"><span lang="en">At Voith I analysed purchasing volume with data from SAP S/4HANA MM and JAGGAER. This example uses simulated data for three years, 14 suppliers and three plants. Filter it and see what I would look at first.</span><span lang="de">Bei Voith habe ich Einkaufsvolumen mit Daten aus SAP S/4HANA MM und JAGGAER ausgewertet. Dieses Beispiel nutzt simulierte Daten für drei Jahre, 14 Lieferanten und drei Werke. Filtern Sie, und Sie sehen, was ich mir zuerst ansehen würde.</span></p></div>
+<section class="tool" id="model">
+ <div class="flt" id="flt">
+  <label><span lang="en">Year</span><span lang="de">Jahr</span><select id="y"></select></label><label><span lang="en">Commodity</span><span lang="de">Warengruppe</span><select id="c"></select></label><label><span lang="en">Supplier country</span><span lang="de">Land des Lieferanten</span><select id="l"></select></label><label><span lang="en">Plant</span><span lang="de">Werk</span><select id="p"></select></label>
+  <button type="button" class="quiet" id="reset"><span lang="en">Clear filters</span><span lang="de">Filter löschen</span></button></div>
+ <dl class="k6" id="kpi" aria-live="polite"></dl>
+ <div class="ch2"><div><h2><span lang="en">Spend by commodity, € million</span><span lang="de">Ausgaben nach Warengruppe, Mio.&nbsp;€</span></h2><div class="bars" id="bc"></div></div><div><h2><span lang="en">Largest suppliers, € million</span><span lang="de">Größte Lieferanten, Mio.&nbsp;€</span></h2><div class="bars" id="bs"></div></div></div>
+ <div class="do"><h2 style="font-size:clamp(24px,2.5vw,32px)"><span lang="en">What I would look at first</span><span lang="de">Was ich mir zuerst ansehen würde</span></h2><ol id="do"></ol></div>
+ <p class="note"><span lang="en">Simulated data. Single source means that only one supplier delivers a commodity in the selection. The shares for contracts and delivery are weighted by spend.</span><span lang="de">Simulierte Daten. Single Source heißt: Für eine Warengruppe liefert in der Auswahl nur ein Lieferant. Die Anteile für Verträge und Liefertreue sind nach Ausgaben gewichtet.</span></p>
+</section>
+</main>
+<nav class="next" aria-label="More"><h2><span lang="en">More work samples</span><span lang="de">Weitere Arbeitsproben</span></h2><div class="rows"><a data-page="sourcing.html" href="sourcing.html"><b><span lang="en">International sourcing</span><span lang="de">Internationale Beschaffung</span></b><span class="d"><span lang="en">What is left of India’s price advantage? The topic of my thesis.</span><span lang="de">Was bleibt vom Preisvorteil aus Indien? Thema meiner Masterarbeit.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="suppliers.html" href="suppliers.html"><b><span lang="en">Supplier evaluation</span><span lang="de">Lieferantenbewertung</span></b><span class="d"><span lang="en">Weight the criteria and derive a recommendation.</span><span lang="de">Kriterien gewichten und eine Empfehlung ableiten.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="eauctions.html" href="eauctions.html"><b><span lang="en">eAuctions</span><span lang="de">Elektronische Auktionen</span></b><span class="d"><span lang="en">Four formats, and when each one fits.</span><span lang="de">Vier Formate und wann welches passt.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a data-page="ai-quotes.html" href="ai-quotes.html"><b><span lang="en">Checking offers with AI</span><span lang="de">Angebote prüfen mit KI</span></b><span class="d"><span lang="en">Three offers become one comparable table.</span><span lang="de">Aus drei Angeboten wird eine vergleichbare Tabelle.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div></nav>
+<footer class="foot"><p class="q"><span lang="en">Do you have questions about this example? I look forward to hearing from you.</span><span lang="de">Haben Sie Fragen zu diesem Beispiel? Ich freue mich auf den Austausch.</span></p>
+ <div class="acts"><a class="f" href="mailto:prathamesh1550@gmail.com">prathamesh1550@gmail.com</a><a href="Lebenslauf_Prathamesh_Shinde.pdf" download><span lang="en">Download CV (German, PDF)</span><span lang="de">Lebenslauf herunterladen (PDF)</span></a><a href="https://www.linkedin.com/in/-prathamesh-shinde/">LinkedIn</a></div>
+ <div class="legal"><span>Prathamesh Shinde, Stuttgart<span class="pr">, prathamesh-de.github.io</span></span><a data-page="datenschutz.html" href="datenschutz.html"><span lang="en">Privacy</span><span lang="de">Datenschutz</span></a></div></footer>
+<script src="site.js"></script>
+<script>
+{
+const {$,$$,T,num,pct}=PS;
+const COM=[["Castings and forgings","Guss- und Schmiedeteile"],["Machined parts","Zerspanungsteile"],["Electronics","Elektronik"],["Plastic parts","Kunststoffteile"],["Standard parts","Normteile"],["Logistics","Logistik"]],SUP=[["DE",0],["IN",0],["CZ",0],["DE",1],["PL",1],["IT",1],["CN",2],["DE",3],["PL",3],["DE",4],["IT",4],["CN",4],["DE",5],["PL",5]];
+/* year, supplier, plant, spend in thousand euros, share under contract, share on time */
+const ROWS=[[0,0,0,1752,89,95],[0,0,1,1279,92,96],[0,0,2,761,94,94],[0,1,0,870,73,87],[0,1,1,519,66,84],[0,1,2,406,67,84],[0,2,0,603,90,92],[0,2,1,530,90,96],[0,2,2,353,83,96],[0,3,0,1490,92,94],[0,3,1,1060,89,94],[0,3,2,589,88,96],[0,4,0,1054,81,93],[0,4,1,711,84,92],[0,4,2,546,77,94],[0,5,0,413,55,88],[0,5,1,257,64,91],[0,5,2,199,64,88],[0,6,0,2055,78,85],[0,6,1,1560,76,81],[0,6,2,896,78,85],[0,7,0,719,81,93],[0,7,1,490,89,93],[0,7,2,339,85,93],[0,8,0,505,74,90],[0,8,1,461,83,90],[0,8,2,310,82,90],[0,9,0,290,38,93],[0,9,1,189,37,90],[0,9,2,127,36,90],[0,10,0,262,34,90],[0,10,1,176,27,91],[0,10,2,111,31,90],[0,11,0,215,21,87],[0,11,1,138,19,83],[0,11,2,102,18,84],[0,12,0,529,70,92],[0,12,1,450,68,92],[0,12,2,267,69,92],[0,13,0,300,49,92],[0,13,1,208,56,91],[0,13,2,163,53,90],[1,0,0,1662,96,94],[1,0,1,1239,90,96],[1,0,2,958,96,96],[1,1,0,695,68,86],[1,1,1,637,68,86],[1,1,2,343,66,86],[1,2,0,707,91,93],[1,2,1,466,89,92],[1,2,2,340,89,95],[1,3,0,1277,92,95],[1,3,1,1110,85,97],[1,3,2,629,88,98],[1,4,0,1115,83,93],[1,4,1,834,77,93],[1,4,2,579,86,93],[1,5,0,492,62,88],[1,5,1,300,59,92],[1,5,2,209,60,92],[1,6,0,2450,72,83],[1,6,1,1863,74,83],[1,6,2,1099,79,81],[1,7,0,757,89,97],[1,7,1,555,89,96],[1,7,2,345,91,95],[1,8,0,623,84,93],[1,8,1,419,81,91],[1,8,2,320,81,92],[1,9,0,296,34,90],[1,9,1,213,40,92],[1,9,2,137,39,91],[1,10,0,227,30,88],[1,10,1,218,31,89],[1,10,2,129,31,90],[1,11,0,195,20,87],[1,11,1,157,26,85],[1,11,2,102,22,86],[1,12,0,640,70,95],[1,12,1,415,70,94],[1,12,2,272,70,93],[1,13,0,340,57,92],[1,13,1,255,53,91],[1,13,2,164,49,89],[2,0,0,2050,90,97],[2,0,1,1315,91,97],[2,0,2,838,96,93],[2,1,0,887,76,84],[2,1,1,609,71,86],[2,1,2,425,75,85],[2,2,0,740,86,93],[2,2,1,561,82,93],[2,2,2,335,86,95],[2,3,0,1535,94,95],[2,3,1,1054,94,97],[2,3,2,696,90,96],[2,4,0,1001,84,91],[2,4,1,838,83,93],[2,4,2,569,83,92],[2,5,0,450,64,92],[2,5,1,317,62,90],[2,5,2,221,60,92],[2,6,0,2296,74,78],[2,6,1,1604,76,80],[2,6,2,1159,80,81],[2,7,0,697,88,96],[2,7,1,518,92,97],[2,7,2,311,85,97],[2,8,0,598,75,91],[2,8,1,458,77,93],[2,8,2,318,83,91],[2,9,0,347,36,90],[2,9,1,264,35,92],[2,9,2,139,39,92],[2,10,0,285,29,91],[2,10,1,213,36,88],[2,10,2,153,34,91],[2,11,0,215,27,83],[2,11,1,145,27,85],[2,11,2,122,25,83],[2,12,0,682,67,96],[2,12,1,498,68,92],[2,12,2,283,69,93],[2,13,0,351,59,91],[2,13,1,294,57,89],[2,13,2,193,54,92]];
+const LAND={DE:['Germany','Deutschland'],IN:['India','Indien'],CZ:['Czechia','Tschechien'],PL:['Poland','Polen'],IT:['Italy','Italien'],CN:['China','China']},PLANT=[['Plant North','Werk Nord'],['Plant South','Werk Süd'],['Plant East','Werk Ost']];
+const mio=k=>T('€'+num(k/1000,1)+'m',num(k/1000,1)+'\u00a0Mio.\u00a0€'),cn=c=>T(COM[c][0],COM[c][1]),sn=s=>T('Supplier ','Lieferant ')+String(s+1).padStart(2,'0');
+const F={y:'',c:'',l:'',p:''};
+function options(){
+ const o=(id,all,list)=>{$('#'+id).innerHTML='<option value="">'+all+'</option>'+list.map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('');$('#'+id).value=F[id]};
+ o('y',T('All','Alle'),[[0,2024],[1,2025],[2,2026]]);o('c',T('All','Alle'),COM.map((x,i)=>[i,cn(i)]));
+ o('l',T('All','Alle'),Object.keys(LAND).map(k=>[k,T(...LAND[k])]));o('p',T('All','Alle'),PLANT.map((x,i)=>[i,T(...x)]));
+}
+const by=(rows,f)=>{const m=new Map();rows.forEach(r=>{const k=f(r);m.set(k,(m.get(k)||0)+r[3])});return[...m].sort((a,b)=>b[1]-a[1])};
+const w=(rows,i)=>{const t=rows.reduce((a,r)=>a+r[3],0);return t?rows.reduce((a,r)=>a+r[3]*r[i],0)/t:0};
+function draw(){
+ const R=ROWS.filter(r=>(F.y===''||r[0]===+F.y)&&(F.c===''||SUP[r[1]][1]===+F.c)&&(F.l===''||SUP[r[1]][0]===F.l)&&(F.p===''||r[2]===+F.p));
+ const tot=R.reduce((a,r)=>a+r[3],0),cs=by(R,r=>SUP[r[1]][1]),ss=by(R,r=>r[1]),count=c=>new Set(R.filter(r=>SUP[r[1]][1]===c).map(r=>r[1])).size;
+ if(!R.length){$('#kpi').innerHTML='';$('#bc').innerHTML=$('#bs').innerHTML='<p style="padding:14px 0">'+T('No data for this selection.','Keine Daten für diese Auswahl.')+'</p>';$('#do').innerHTML='';return}
+ const single=cs.filter(([c])=>count(c)===1),sv=single.reduce((a,x)=>a+x[1],0),top3=ss.slice(0,3).reduce((a,x)=>a+x[1],0),con=w(R,4),del=w(R,5);
+ const K=[[T('Total spend','Gesamtausgaben'),mio(tot)],[T('Active suppliers','Aktive Lieferanten'),num(ss.length)],[T('Share of the three largest suppliers','Anteil der drei größten Lieferanten'),pct(top3/tot*100),top3/tot>.6],[T('Single-source share','Anteil Single Source'),pct(sv/tot*100),sv/tot>.15],[T('Covered by contracts','Durch Verträge abgedeckt'),pct(con),con<70],[T('Delivered on time','Pünktlich geliefert'),pct(del),del<90]];
+ $('#kpi').innerHTML=K.map(k=>'<div'+(k[2]?' class="al"':'')+'><dt>'+k[0]+'</dt><dd>'+k[1]+'</dd></div>').join('');
+ const mc=cs[0][1],ms=ss[0][1];
+ $('#bc').innerHTML=cs.map(([c,v])=>'<button type="button" class="b'+(count(c)===1?' on':'')+'" data-c="'+c+'"><span>'+cn(c)+(count(c)===1?'<small>'+T('one supplier only','nur ein Lieferant')+'</small>':'')+'</span><span><i style="width:'+v/mc*100+'%"></i></span><span>'+num(v/1000,1)+'</span></button>').join('');
+ $('#bs').innerHTML=ss.slice(0,6).map(([s,v])=>'<div class="b"><span>'+sn(s)+', '+SUP[s][0]+'</span><span><i style="width:'+v/ms*100+'%"></i></span><span>'+num(v/1000,1)+'</span></div>').join('');
+ /* findings, worst first */
+ const X=[];
+ if(single.length){const [c,v]=single[0];X.push([9,T(cn(c)+': one supplier only',cn(c)+': nur ein Lieferant'),T(mio(v)+' depend on a single source. I would check a second supplier and the stock for critical parts.',mio(v)+' hängen an einer Quelle. Ich würde einen zweiten Lieferanten und den Bestand für kritische Teile prüfen.')])}
+ const cc=cs.map(([c,v])=>[c,w(R.filter(r=>SUP[r[1]][1]===c),4),v]).sort((a,b)=>a[1]-b[1])[0];
+ if(cc[1]<70)X.push([7,T(cn(cc[0])+': few contracts',cn(cc[0])+': wenig unter Vertrag'),T('Only '+pct(cc[1])+' of '+mio(cc[2])+' is covered by contracts. I would bundle the demand and tender a framework contract.','Nur '+pct(cc[1])+' von '+mio(cc[2])+' sind durch Verträge abgedeckt. Ich würde den Bedarf bündeln und einen Rahmenvertrag ausschreiben.')]);
+ const dd=ss.map(([s,v])=>[s,w(R.filter(r=>r[1]===s),5),v]).sort((a,b)=>a[1]-b[1])[0];
+ if(dd[1]<90)X.push([6,T(sn(dd[0])+': late deliveries',sn(dd[0])+': liefert unpünktlich'),T('Only '+pct(dd[1])+' on time. I would clarify the causes with the supplier and agree an improvement plan.','Nur '+pct(dd[1])+' pünktlich. Ich würde die Ursachen mit dem Lieferanten klären und einen Maßnahmenplan vereinbaren.')]);
+ if(X.length<3&&ss.length>1)X.push([4,T('The three largest suppliers','Die drei größten Lieferanten'),T('They account for '+pct(top3/tot*100)+' of the spend. I would start the price talks there, because small changes have the largest effect.','Auf sie entfallen '+pct(top3/tot*100)+' der Ausgaben. Dort würde ich Preisgespräche beginnen, weil kleine Änderungen am meisten bewirken.')]);
+ $('#do').innerHTML=X.sort((a,b)=>b[0]-a[0]).slice(0,3).map(x=>'<li><b>'+x[1]+'</b>'+x[2]+'</li>').join('');
+}
+['y','c','l','p'].forEach(k=>$('#'+k).addEventListener('change',e=>{F[k]=e.target.value;draw()}));
+$('#bc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F.c=F.c===b.dataset.c?'':b.dataset.c;$('#c').value=F.c;draw()});
+$('#reset').addEventListener('click',()=>{for(const k in F)F[k]='';options();draw()});
+PS.page(()=>{options();draw()});
+}
+</script>
+</body></html>
