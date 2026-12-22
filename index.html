@@ -40,7 +40,7 @@ html[lang=en] [lang=de],html[lang=de] [lang=en]{display:none!important}
  <div class="me"><b>Prathamesh Shinde</b><span><span id="role">Strategic procurement</span><span class="ind"><span lang="en">, automotive and industry</span><span lang="de">, Automotive und Industrie</span></span></span></div>
  <nav aria-label="Sections">
   <a href="#experience"><span lang="en">Skills</span><span lang="de">Können</span></a>
-  <a href="#work-sample"><span lang="en">Work sample</span><span lang="de">Arbeitsprobe</span></a>
+  <a href="#work-sample"><span lang="en">Work samples</span><span lang="de">Arbeitsproben</span></a>
   <a href="#background"><span lang="en">Background</span><span lang="de">Werdegang</span></a>
   <a href="#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
  </nav>
@@ -101,7 +101,7 @@ h1{font-size:clamp(42px,7.2vw,98px);line-height:.97;letter-spacing:-.042em}html[
 .co h3{font-size:23px;line-height:1.2;letter-spacing:-.01em}.co h3 a{display:inline-block;padding:9px 0;margin:-9px 0;text-decoration:none}.co h3 a:hover{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:5px}
 .co p{color:var(--mute);font-size:16px;margin-top:4px}
 .its{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(26px,4vw,56px)}
-.it{position:relative}.it h4{font-size:19px;line-height:1.3;transition:color .25s}.it p{color:var(--mute);margin-top:4px;transition:color .25s}
+.it{position:relative}.it a{display:inline-block;padding:9px 0;margin:-9px 0;font-weight:600;color:var(--ink);text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:4px}.it h4{font-size:19px;line-height:1.3;transition:color .25s}.it p{color:var(--mute);margin-top:4px;transition:color .25s}
 .lens .it h4,.lens .it p{color:var(--dim)}.lens .it h4{font-weight:500}
 .lens .it.on h4{color:var(--hot);font-weight:700}.lens .it.on p{color:var(--ink)}
 .lens .it.on::before{content:"";position:absolute;left:-17px;top:8px;width:9px;height:9px;background:var(--acc)}
@@ -136,7 +136,8 @@ h1{font-size:clamp(42px,7.2vw,98px);line-height:.97;letter-spacing:-.042em}html[
     <p lang="en">Strategic purchasing, Heidenheim</p><p lang="de">Strategischer Einkauf, Heidenheim</p>
     <p lang="en">October 2025 to April 2026, <span class="nw">full-time internship</span></p><p lang="de">Oktober 2025 bis April 2026, Praktikum&nbsp;in&nbsp;Vollzeit</p></div></div>
    <div class="its">
-    <div class="it" data-r="str com tra"><h4><span lang="en">Negotiation preparation</span><span lang="de">Verhandlungsvorbereitung</span></h4><p lang="en">Prepared cost, price and offer analyses for supplier negotiations, and supported eAuctions.</p><p lang="de">Kosten-, Preis- und Angebotsanalysen für Lieferantenverhandlungen erstellt, eAuctions unterstützt.</p></div>
+    <div class="it" data-r="str com tra"><h4><span lang="en">Negotiation preparation</span><span lang="de">Verhandlungsvorbereitung</span></h4><p lang="en">Prepared cost, price and offer analyses for supplier negotiations.</p><p lang="de">Kosten-, Preis- und Angebotsanalysen für Lieferantenverhandlungen erstellt.</p></div>
+    <div class="it" data-r="str com tra"><h4>eAuctions</h4><p lang="en">Supported eAuctions in four formats: English reverse, English ticker, Dutch and Hong Kong. <a href="#eauctions">See how they work</a></p><p lang="de">eAuctions in vier Formaten unterstützt: Englische Reverse-Auktion, Englische Ticker-Auktion, Holländische und Hongkong-Auktion. <a href="#eauctions">So funktionieren sie</a></p></div>
     <div class="it" data-r="str com ana"><h4><span lang="en">Spend analysis</span><span lang="de">Spend-Analyse</span></h4><p lang="en">Analysed purchasing data from SAP S/4HANA MM and JAGGAER.</p><p lang="de">Einkaufsdaten aus SAP S/4HANA MM und JAGGAER ausgewertet.</p></div>
     <div class="it" data-r="ana tra"><h4><span lang="en">Reporting</span><span lang="de">Reporting</span></h4><p lang="en">Prepared and visualised purchasing data with Power BI, Power Query and Excel.</p><p lang="de">Einkaufsdaten mit Power BI, Power Query und Excel aufbereitet und visualisiert.</p></div>
     <div class="it" data-r="tec com"><h4><span lang="en">Supply risk and master data</span><span lang="de">Risiken und Stammdaten</span></h4><p lang="en">Analysed supply risks and maintained material and supplier data.</p><p lang="de">Beschaffungsrisiken analysiert, Artikel- und Lieferantenstammdaten gepflegt.</p></div>
@@ -194,7 +195,50 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;heigh
 </section>
 
 <style>
-.tl{margin-top:clamp(36px,5vw,64px);--n:138;--de:75.362%}
+.auc{background:var(--field)}
+.fmt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,2.8vw,40px);margin-top:clamp(28px,3.4vw,44px)}
+.fmt article{border-top:2px solid var(--ink);padding-top:14px}
+.fmt h3{font-size:20px;line-height:1.2;letter-spacing:-.01em}
+.fmt svg{display:block;width:100%;height:236px;margin:12px 0 14px}.fmt svg text{font-size:14px;fill:var(--mute)}.fmt svg .res{font-size:18px;font-weight:800;fill:var(--ink)}
+.fmt p{line-height:1.45}.fmt .fit{color:var(--mute);margin-top:8px}
+.key{display:flex;align-items:center;gap:9px;margin-top:22px;font-size:16px}.key i{width:11px;height:11px;border-radius:50%;background:var(--ink)}.key i.b{background:var(--hot);margin-left:16px}
+.pick{display:none}
+.again{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:clamp(28px,3vw,40px)}
+.again button{min-height:46px;padding:0 20px;border:1.5px solid var(--ink);background:none;font-weight:600}.again button:hover{background:var(--ink);color:var(--field)}
+.again p{color:var(--mute);font-size:16px;max-width:62ch}
+@media(max-width:1160px){.fmt{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}}
+@media(max-width:600px){.pick{display:grid;margin-top:24px}.fmt{display:block;margin-top:22px}.fmt article{display:none;border:0;padding:0}.fmt article.on{display:block}.fmt h3{display:none}}
+</style>
+<section class="band auc" id="eauctions">
+ <h2><span lang="en">Four eAuctions, one contract.</span><span lang="de">Vier eAuctions, ein Auftrag.</span></h2>
+ <p class="lead"><span lang="en">At <span class="nw">Voith</span> I supported eAuctions in these four formats. Watch the same three suppliers in each one.</span><span lang="de">Bei Voith habe ich eAuctions in diesen vier Formaten unterstützt. Sehen Sie, wie dieselben drei Lieferanten in jedem Format bieten.</span></p>
+ <p class="key"><i></i><span lang="en">Suppliers A and C</span><span lang="de">Lieferanten A und C</span><i class="b"></i><span lang="en">Supplier B</span><span lang="de">Lieferant B</span></p>
+ <div class="pills pick" id="pick" role="group" aria-label="eAuction">
+  <button type="button" data-f="rev" aria-pressed="true"><span lang="en">English reverse</span><span lang="de">Englische Reverse-Auktion</span></button>
+  <button type="button" data-f="tic" aria-pressed="false"><span lang="en">English ticker</span><span lang="de">Englische Ticker-Auktion</span></button>
+  <button type="button" data-f="dut" aria-pressed="false"><span lang="en">Dutch</span><span lang="de">Holländische Auktion</span></button>
+  <button type="button" data-f="hon" aria-pressed="false"><span lang="en">Hong Kong</span><span lang="de">Hongkong-Auktion</span></button>
+ </div>
+ <div class="fmt" id="fmt">
+  <article data-f="rev" class="on"><h3><span lang="en">English reverse</span><span lang="de">Englische Reverse-Auktion</span></h3><svg role="img"></svg>
+   <p lang="en">Suppliers undercut each other and can see their rank. The lowest bid wins.</p><p lang="de">Lieferanten unterbieten sich gegenseitig und können ihren Rang sehen. Das niedrigste Gebot gewinnt.</p>
+   <p class="fit" lang="en">Fits three or more suppliers with close offers.</p><p class="fit" lang="de">Passt bei drei oder mehr Lieferanten mit ähnlichen Angeboten.</p></article>
+  <article data-f="tic"><h3><span lang="en">English ticker</span><span lang="de">Englische Ticker-Auktion</span></h3><svg role="img"></svg>
+   <p lang="en">The price falls in fixed steps. Suppliers confirm each step or drop out, until one is left.</p><p lang="de">Der Preis fällt in festen Schritten. Wer einen Schritt nicht bestätigt, scheidet aus, bis einer übrig bleibt.</p>
+   <p class="fit" lang="en">Fits when the buyer wants to set the pace.</p><p class="fit" lang="de">Passt, wenn der Einkauf das Tempo vorgeben will.</p></article>
+  <article data-f="dut"><h3><span lang="en">Dutch</span><span lang="de">Holländische Auktion</span></h3><svg role="img"></svg>
+   <p lang="en">The price starts low and rises. The first supplier to accept wins.</p><p lang="de">Der Preis startet niedrig und steigt. Wer zuerst zusagt, gewinnt.</p>
+   <p class="fit" lang="en">Fits few suppliers and a fast decision.</p><p class="fit" lang="de">Passt bei wenigen Lieferanten und einer schnellen Entscheidung.</p></article>
+  <article data-f="hon"><h3><span lang="en">Hong Kong</span><span lang="de">Hongkong-Auktion</span></h3><svg role="img"></svg>
+   <p lang="en">Starts like the ticker, but runs on until the last supplier stops. Nobody is told how many are left.</p><p lang="de">Beginnt wie der Ticker, läuft aber weiter, bis auch der letzte Lieferant aussteigt. Niemand erfährt, wie viele noch dabei sind.</p>
+   <p class="fit" lang="en">Fits when one supplier is clearly ahead.</p><p class="fit" lang="de">Passt, wenn ein Lieferant klar vorn liegt.</p></article>
+ </div>
+ <div class="again"><button type="button" id="again"><span lang="en">Play again</span><span lang="de">Noch einmal abspielen</span></button>
+  <p><span lang="en">Suppliers and prices are made up. In a real auction, the result depends on how each supplier behaves.</span><span lang="de">Lieferanten und Preise sind erfunden. In einer echten Auktion hängt das Ergebnis vom Verhalten der Lieferanten ab.</span></p></div>
+</section>
+
+<style>
+.tl{margin-top:clamp(36px,5vw,64px);--n:102;--de:66.667%}
 .r{display:grid;grid-template-columns:minmax(0,4.6fr) minmax(0,7.4fr);column-gap:clamp(20px,3vw,48px);border-bottom:1px solid var(--rule)}.r:last-child{border:0}
 .t{display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 14px;padding:11px 0}.t svg{width:26px;height:26px;margin-top:1px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .t b{display:block;font-size:18px;line-height:1.35}.t small{display:block;font-size:15px;line-height:1.4;color:var(--mute)}
@@ -203,11 +247,12 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;heigh
 .k .w{background:var(--ink)}.k .p{background:var(--acc)}
 .k .m{width:26px;height:18px;margin-top:-9px;background:none;margin-left:8px}.k .m svg{display:block;width:26px;height:18px;box-shadow:0 0 0 1px var(--rule)}
 .k .m::before{content:"";position:absolute;left:-8px;top:-16px;height:50px;width:2px;background:var(--ink)}
+.k .d{width:16px;height:16px;margin-top:-8px;border-radius:50%}
 .k .s{width:20px;height:20px;margin-top:-10px;border-radius:50%;background:var(--acc)}
 .t svg.fl{display:none}
 .y .k{height:54px;font-size:15px;color:var(--mute)}.y .k span{position:absolute;bottom:7px;left:calc(var(--a)*100%/var(--n))}
 .y .k em{position:absolute;top:6px;left:calc(var(--de) + 8px);font-style:normal;font-weight:700;color:var(--ink);white-space:nowrap}
-@media(max-width:1100px){.r{display:block;border:0}.r.y{display:none}.k{display:none}.t{position:relative;padding:0 0 26px;gap:0 18px}.r:last-child .t{padding:0}
+@media(max-width:940px){.r{display:block;border:0}.r.y{display:none}.k{display:none}.t{position:relative;padding:0 0 26px;gap:0 18px}.r:last-child .t{padding:0}
  .t::before{content:"";position:absolute;left:12px;top:2px;bottom:-2px;width:2px;background:var(--rule)}.r:last-child .t::before{display:none}.in .t::before{background:var(--acc)}
  .t svg.fl{display:inline-block;width:22px;height:15px;margin:0 0 -1px 10px;stroke:none;box-shadow:0 0 0 1px var(--rule)}.t>svg{position:relative;background:var(--bg);box-shadow:0 0 0 5px var(--bg)}}
 </style>
@@ -222,19 +267,19 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;heigh
 </defs></svg>
 <section class="band" id="background">
  <h2><span lang="en">From Mumbai to Stuttgart.</span><span lang="de">Von Mumbai nach Stuttgart.</span></h2>
- <p class="lead"><span lang="en">I moved to Germany in 2024 to work in procurement. I learned the language first, in more than 640 classroom units at the Goethe-Institut. With suppliers in India, I can also speak Hindi and Marathi.</span><span lang="de">2024 bin ich nach Deutschland gezogen, um im Einkauf zu arbeiten. Deutsch habe ich vorher gelernt, in über 640 Unterrichtseinheiten am Goethe-Institut. Mit Lieferanten in Indien kann ich auch Hindi und Marathi sprechen.</span></p>
+ <p class="lead"><span lang="en">I moved to Germany in 2024 to work in procurement. I learned German up to B1 in Mumbai first, then took it to B2 at university, alongside my MBA. With suppliers in India, I can also speak Hindi and Marathi.</span><span lang="de">2024 bin ich nach Deutschland gezogen, um im Einkauf zu arbeiten. Deutsch habe ich in Mumbai bis B1 gelernt und an der Hochschule neben dem MBA auf B2 gebracht. Mit Lieferanten in Indien kann ich auch Hindi und Marathi sprechen.</span></p>
  <div class="tl">
-  <div class="r y" aria-hidden="true"><div class="t"></div><div class="k"><span style="--a:0">2016</span><span style="--a:12">2017</span><span style="--a:24">2018</span><span style="--a:36">2019</span><span style="--a:48">2020</span><span style="--a:60">2021</span><span style="--a:72">2022</span><span style="--a:84">2023</span><span style="--a:96">2024</span><span style="--a:108">2025</span><span style="--a:120">2026</span><span style="--a:132;left:auto;right:0">2027</span><em lang="en">In Germany</em><em lang="de">In Deutschland</em></div></div>
-  <div class="r"><div class="t"><svg aria-hidden="true"><use href="#cap"/></svg><div><b>Bachelor of Commerce</b><small lang="en">Business administration (BWL equivalent), University of Mumbai, <span class="nw">2016 to 2019</span></small><small lang="de">BWL-äquivalent, University of Mumbai, <span class="nw">2016 bis 2019</span></small></div></div><div class="k"><i style="--a:5;--b:40"></i></div></div>
-  <div class="r"><div class="t"><svg aria-hidden="true"><use href="#case"/></svg><div><b><span lang="en">Data and process analyst</span><span lang="de">Analyst für Daten und Prozesse</span></b><small lang="en">IKS Health, Mumbai, <span class="nw">2020 to 2023</span></small><small lang="de">IKS Health, Mumbai, <span class="nw">2020 bis 2023</span></small></div></div><div class="k"><i class="w" style="--a:50;--b:87"></i></div></div>
-  <div class="r"><div class="t"><svg aria-hidden="true"><use href="#talk"/></svg><div><b><span lang="en">German, from A1 to B2.1</span><span lang="de">Deutsch, von A1 bis B2.1</span></b><small lang="en">Goethe-Institut, India, <span class="nw">2023 to 2024</span></small><small lang="de">Goethe-Institut, Indien, <span class="nw">2023 bis 2024</span></small></div></div><div class="k"><i style="--a:87;--b:104"></i></div></div>
-  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#fly"/></svg><div><b><span lang="en">Move to Germany</span><span lang="de">Umzug nach Deutschland</span><svg class="fl" aria-hidden="true"><use href="#ger"/></svg></b><small>September 2024</small></div></div><div class="k"><i class="m" style="--a:104"><svg aria-hidden="true"><use href="#ger"/></svg></i></div></div>
-  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#cap"/></svg><div><b>MBA General Management</b><small lang="en">Hochschule Hof, <span class="nw">2024 to 2027</span>. Thesis in international procurement, average grade 1.7 after two semesters.</small><small lang="de">Hochschule Hof, <span class="nw">2024 bis 2027</span>. Masterarbeit im internationalen Einkauf, Schnitt 1,7 nach zwei Semestern.</small></div></div><div class="k"><i style="--a:105;--b:135"></i></div></div>
-  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#cert"/></svg><div><b><span lang="en">SAP S/4HANA certificate</span><span lang="de">SAP-S/4HANA-Zertifikat</span></b><small lang="en">MM, PP, CO and SD, February 2025</small><small lang="de">MM, PP, CO und SD, Februar 2025</small></div></div><div class="k"><i style="--a:105;--b:110"></i></div></div>
-  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#talk"/></svg><div><b><span lang="en">Business German, grade 1.0</span><span lang="de">Deutsch im Unternehmen, Note&nbsp;1,0</span></b><small lang="en">Hochschule Hof, July 2025. 1.0 is the top grade.</small><small lang="de">Hochschule Hof, Juli 2025</small></div></div><div class="k"><i style="--a:110;--b:115"></i></div></div>
-  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#case"/></svg><div><b>Voith</b><small lang="en">Strategic purchasing, <span class="nw">2025 to 2026</span></small><small lang="de">Strategischer Einkauf, <span class="nw">2025 bis 2026</span></small></div></div><div class="k"><i class="p" style="--a:117;--b:124"></i></div></div>
-  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#case"/></svg><div><b>Mercedes-Benz</b><small lang="en">Powertrain purchasing, 2026</small><small lang="de">Facheinkauf Antriebsstrang, 2026</small></div></div><div class="k"><i class="p" style="--a:125;--b:131"></i></div></div>
-  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#go"/></svg><div><b><span lang="en">Ready to start with you</span><span lang="de">Bereit für den Start bei Ihnen</span></b><small lang="en">February 2027</small><small lang="de">Februar 2027</small></div></div><div class="k"><i class="s" style="--a:133"></i></div></div>
+  <div class="r y" aria-hidden="true"><div class="t"></div><div class="k"><span style="--a:0">2019</span><span style="--a:12">2020</span><span style="--a:24">2021</span><span style="--a:36">2022</span><span style="--a:48">2023</span><span style="--a:60">2024</span><span style="--a:72">2025</span><span style="--a:84">2026</span><span style="--a:96">2027</span><em lang="en">In Germany</em><em lang="de">In Deutschland</em></div></div>
+  <div class="r"><div class="t"><svg aria-hidden="true"><use href="#cap"/></svg><div><b><span lang="en">Bachelor of Commerce completed</span><span lang="de">Bachelor of Commerce abgeschlossen</span></b><small lang="en">Business administration (BWL equivalent), University of Mumbai, 2019</small><small lang="de">BWL-äquivalent, University of Mumbai, 2019</small></div></div><div class="k"><i class="d" style="--a:4"></i></div></div>
+  <div class="r"><div class="t"><svg aria-hidden="true"><use href="#case"/></svg><div><b><span lang="en">Data and process analyst</span><span lang="de">Analyst für Daten und Prozesse</span></b><small lang="en">IKS Health, Mumbai, <span class="nw">2020 to 2023</span></small><small lang="de">IKS Health, Mumbai, <span class="nw">2020 bis 2023</span></small></div></div><div class="k"><i class="w" style="--a:14;--b:51"></i></div></div>
+  <div class="r"><div class="t"><svg aria-hidden="true"><use href="#talk"/></svg><div><b><span lang="en">German, from A1 to B1</span><span lang="de">Deutsch, von A1 bis B1</span></b><small lang="en">Goethe-Institut, Mumbai, <span class="nw">2023 to 2024</span></small><small lang="de">Goethe-Institut, Mumbai, <span class="nw">2023 bis 2024</span></small></div></div><div class="k"><i style="--a:51;--b:68"></i></div></div>
+  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#fly"/></svg><div><b><span lang="en">Move to Germany</span><span lang="de">Umzug nach Deutschland</span><svg class="fl" aria-hidden="true"><use href="#ger"/></svg></b><small>September 2024</small></div></div><div class="k"><i class="m" style="--a:68"><svg aria-hidden="true"><use href="#ger"/></svg></i></div></div>
+  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#cap"/></svg><div><b>MBA General Management</b><small lang="en">Hochschule Hof, <span class="nw">2024 to 2027</span>. Thesis in international procurement, average grade 1.7 after two semesters.</small><small lang="de">Hochschule Hof, <span class="nw">2024 bis 2027</span>. Masterarbeit im internationalen Einkauf, Schnitt 1,7 nach zwei Semestern.</small></div></div><div class="k"><i style="--a:69;--b:99"></i></div></div>
+  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#cert"/></svg><div><b><span lang="en">SAP S/4HANA certificate</span><span lang="de">SAP-S/4HANA-Zertifikat</span></b><small lang="en">MM, PP, CO and SD, February 2025</small><small lang="de">MM, PP, CO und SD, Februar 2025</small></div></div><div class="k"><i style="--a:69;--b:74"></i></div></div>
+  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#talk"/></svg><div><b><span lang="en">German, from B1 to B2</span><span lang="de">Deutsch, von B1 bis B2</span></b><small lang="en">Business German at Hochschule Hof, alongside the MBA, 2025. Grade 1.0, the best possible.</small><small lang="de">Deutsch im Unternehmen, Hochschule Hof, neben dem MBA, 2025. Note&nbsp;1,0.</small></div></div><div class="k"><i style="--a:74;--b:79"></i></div></div>
+  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#case"/></svg><div><b>Voith</b><small lang="en">Strategic purchasing, <span class="nw">2025 to 2026</span></small><small lang="de">Strategischer Einkauf, <span class="nw">2025 bis 2026</span></small></div></div><div class="k"><i class="p" style="--a:81;--b:88"></i></div></div>
+  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#case"/></svg><div><b>Mercedes-Benz</b><small lang="en">Powertrain purchasing, 2026</small><small lang="de">Facheinkauf Antriebsstrang, 2026</small></div></div><div class="k"><i class="p" style="--a:89;--b:95"></i></div></div>
+  <div class="r in"><div class="t"><svg aria-hidden="true"><use href="#go"/></svg><div><b><span lang="en">Ready to start with you</span><span lang="de">Bereit für den Start bei Ihnen</span></b><small lang="en">February 2027</small><small lang="de">Februar 2027</small></div></div><div class="k"><i class="s" style="--a:97"></i></div></div>
  </div>
 </section>
 
@@ -301,7 +346,7 @@ function show(){
  $('#why').innerHTML=role?'<span lang="en">'+ROLES[role].en[2]+'</span><span lang="de">'+ROLES[role].de[2]+'</span>':whyText;
  $('#mail').href='mailto:prathamesh1550@gmail.com?subject='+encodeURIComponent(T('Interview invitation','Einladung zum Gespräch')+(role?': '+ROLES[role][lang][0]:''));
  $('#say').textContent='';$('#out').hidden=true;
- draw();
+ draw();auctions();
 }
 const slug=()=>role?ROLES[role][lang][1]:lang;
 function fromLink(){
@@ -380,6 +425,74 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
  io.observe(sv);
 }
 
+/* eAuctions: four formats on one clock. t counts price steps, the longest format takes nine */
+const END=9,BIDS=[[0,'A',26],[0,'B',25.5],[0,'C',25],[1,'B',24.5],[1.9,'C',24],[2.8,'A',23.5],[3.6,'B',23],[4.6,'A',22.5],[5.4,'B',22],[6.4,'A',21.5],[7.2,'B',21]];
+const STEP={ /* first price, direction, number of steps, last step each supplier confirms */
+ tic:{p:26,d:-1,n:7,C:2,A:5},hon:{p:26,d:-1,n:9,C:2,A:5},dut:{p:14,d:1,n:5}};
+/* price range: shared on wide screens so the four can be compared, its own when only one is shown */
+const SPAN={rev:[26,20.4],tic:[26,19],hon:[26,17.2],dut:[18,14]};
+const e0=x=>eur(x,0);
+function auction(el,t){
+ const id=el.parentNode.dataset.f,W=el.clientWidth,Hh=el.clientHeight;if(!W)return;
+ const solo=getComputedStyle($('#pick')).display!=='none',[hi,lo]=solo?SPAN[id]:[26,14];
+ const w=(W-16)/END,x=k=>4+k*w,y=p=>38+(hi-p)/(hi-lo)*(Hh-66),f=n=>n.toFixed(1);
+ const ink='var(--ink)',hot='var(--hot)',mut='var(--mute)';
+ const line=(d,c,q)=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+q+'" stroke-linejoin="round" stroke-linecap="round"/>';
+ const dot=(a,b,c,r)=>'<circle cx="'+f(a)+'" cy="'+f(b)+'" r="'+r+'" fill="'+c+'"/>';
+ const txt=(a,b,v,an,cl)=>'<text x="'+f(a)+'" y="'+f(b)+'" text-anchor="'+(an||'start')+'"'+(cl?' class="'+cl+'"':'')+'>'+v+'</text>';
+ let g='';
+ if(id==='rev'){
+  g+=txt(x(0),y(26)-12,e0(26));
+  for(const n of ['C','A','B']){
+   const c=n==='B'?hot:n==='A'?ink:mut;let d='',last=0;
+   for(const [k,m,p] of BIDS){if(m!==n||k>t)continue;d+=d?'H'+f(x(k))+'V'+f(y(p)):'M'+f(x(k))+' '+f(y(p));last=p;if(k)g+=dot(x(k),y(p),c,3.2)}
+   g+=line(d+'H'+f(x(Math.min(t,END))),c,n==='B'?3.5:2);
+   if(n!=='B')g+=txt(x(END)+4,y(last)-8,t>=END?n:'','end');
+  }
+  if(t>=END)g+=dot(x(END),y(21),hot,8)+txt(W-2,y(21)+32,T('B wins, ','B gewinnt, ')+e0(21),'end','res');
+ }else{
+  const S=STEP[id],up=S.d>0,P=k=>S.p+S.d*k,till=Math.min(t,S.n);
+  let d='M'+f(x(0))+' '+f(y(S.p)),alone='';
+  g+=txt(x(0),up?y(S.p)+22:y(S.p)-22,e0(S.p));
+  for(let k=0;k<S.n&&k<till;k++){
+   const r=f(x(Math.min(k+1,till)));
+   if(!up&&k>S.A+1){alone+=(alone?'V'+f(y(P(k))):'M'+f(x(k))+' '+f(y(P(k-1)))+'V'+f(y(P(k))))+'H'+r}
+   else d+=(k?'V'+f(y(P(k))):'')+'H'+r;
+   if(!up&&t>k+.45){
+    const who=['A','B','C'].filter(n=>n==='B'||k<=S[n]);
+    who.forEach((n,i)=>{g+=dot(x(k)+w*(.5+(i-(who.length-1)/2)*.27),y(P(k))-8,n==='B'?hot:ink,2.8)});
+    for(const n of ['C','A'])if(k===S[n]+1)g+=txt(x(k)+w*.5+6,y(P(k))-17,T(n+' out',n+' raus'));
+   }
+  }
+  g+=line(d,ink,2.6)+(alone?line(alone,hot,3.5):'');
+  if(t>=S.n){
+   const X=x(S.n),Y=y(P(S.n-1));
+   g+=dot(X,Y,hot,8)+txt(Math.min(X+44,W-2),up?Y-20:Y+32,(up?T('B accepts, ','B sagt zu, '):T('B wins, ','B gewinnt, '))+e0(P(S.n-1)),'end','res');
+  }
+ }
+ el.innerHTML=g;
+ const r={rev:[26,21],tic:[26,20],hon:[26,18],dut:[14,18]}[id];
+ el.setAttribute('aria-label',T((id==='dut'?'The price rises from ':'The price falls from ')+e0(r[0])+' to '+e0(r[1])+'. Supplier B wins.',(id==='dut'?'Der Preis steigt von ':'Der Preis fällt von ')+e0(r[0])+' auf '+e0(r[1])+'. Lieferant B gewinnt.'));
+}
+const charts=$$('#fmt svg'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let run=0,clock=END;
+const auctions=()=>charts.forEach(c=>auction(c,clock));
+function play(){
+ cancelAnimationFrame(run);
+ if(calm){clock=END;auctions();return}
+ const t0=performance.now(),go=n=>{clock=Math.min(END,Math.max(0,(n-t0)/620));auctions();if(clock<END)run=requestAnimationFrame(go)};
+ run=requestAnimationFrame(go);
+}
+$('#again').addEventListener('click',play);
+$('#pick').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ $$('#pick button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ $$('#fmt article').forEach(a=>a.classList.toggle('on',a.dataset.f===b.dataset.f));
+ play();
+});
+new ResizeObserver(auctions).observe($('#fmt'));
+if(!calm){const seen=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){seen.disconnect();play()}},{threshold:.35});seen.observe($('#fmt'))}
+
 /* copy */
 function profile(){
  const r=role?ROLES[role][lang][0]:T('Strategic procurement','Strategischer Einkauf');
@@ -391,6 +504,7 @@ Available: February 2027, full-time
 Work permit: valid for Germany
 Location: Stuttgart, will relocate anywhere in Germany
 Purchasing: Mercedes-Benz AG, powertrain purchasing (06/2026 to 11/2026) and Voith GmbH, strategic purchasing (10/2025 to 04/2026), both full-time internships
+Focus: tenders, offer analysis, spend analysis, eAuctions
 Before that: data and process analyst, IKS Health, Mumbai (03/2020 to 03/2023)
 Degree: MBA General Management, Hochschule Hof (expected 03/2027)
 Systems: Excel and Power BI (very good), SAP S/4HANA MM and JAGGAER (good)
@@ -405,6 +519,7 @@ Verfügbar: Februar 2027, Vollzeit
 Arbeitserlaubnis: gültig für Deutschland
 Standort: Stuttgart, deutschlandweit umzugsbereit
 Einkauf: Mercedes-Benz AG, Facheinkauf Antriebsstrang (06/2026 bis 11/2026) und Voith GmbH, Strategischer Einkauf (10/2025 bis 04/2026), beides Praktika in Vollzeit
+Schwerpunkte: Ausschreibungen, Angebotsanalysen, Spend-Analysen, eAuctions
 Davor: Analyst für Daten und Prozesse, IKS Health, Mumbai (03/2020 bis 03/2023)
 Abschluss: MBA General Management, Hochschule Hof (voraussichtlich 03/2027)
 Systeme: Excel und Power BI (sehr gut), SAP S/4HANA MM und JAGGAER (gut)
